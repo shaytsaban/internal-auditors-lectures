@@ -1,0 +1,183 @@
+<!-- 22 · opener 3.4 -->
+<section class="slide dark o4 op" id="op4" data-title="3.4 · פרויקט בחריגה: בדיקת ההחלטה להמשיך">
+  <div class="orb bleed" style="width:240px;height:240px;left:-90px;bottom:-110px;background:radial-gradient(circle at 60% 40%,#a995ff,#6d4df2 70%);opacity:.6"></div>
+  <div class="oph"><div class="bignum" style="color:#9d86ff">3.4</div><div><div class="kick">אפשרות רביעית · הכלי: דף מצב פרויקט</div><h1>פרויקט בחריגה: בדיקת ההחלטה להמשיך</h1></div></div>
+  <p class="sub"><b>מטרת המפגש:</b> לתת למבקר דף אחד לבדיקת פרויקט בחריגה: מה היקף החריגה מול התקציב המקורי, האם התשלום מקדים את הביצוע, ועל סמך מה אושרה כל תוספת תקציב.</p>
+  <div class="lab">מהלך המפגש, 60 דקות</div>
+  <div class="tl stg" data-s="1" style="--ac:#8a70ff">
+    <div class="seg" style="flex:24"><u>10 דקות</u><b>1. פתיחה: היקף החריגה</b><p><b>על המסך:</b> פרויקט בדוי, תקציב מקורי של 80 מיליון ש״ח ושלוש תוספות. ההנהלה מדווחת על חריגה של 4% מול התקציב המעודכן.</p><p><b>המשתתפים:</b> מחשבים מתיק הפרויקט את החריגה מול התקציב המקורי.</p></div>
+    <div class="seg" style="flex:25"><u>15 דקות</u><b>2. שלוש בדיקות חשבון</b><p><b>על המסך:</b> טבלת הפרויקט לאורך שמונה רבעונים. חריגה מול התקציב המקורי, שיעור התשלום מול שיעור הביצוע, ועלות חזויה בסיום.</p><p><b>המשתתפים:</b> ממלאים את הבדיקות בדף המצב, ומאתרים את הרבעון שבו התשלום עקף את הביצוע.</p></div>
+    <div class="seg" style="flex:25"><u>15 דקות</u><b>3. ההחלטה להמשיך</b><p><b>על המסך:</b> פרוטוקול בדוי של הדירקטוריון, שבו אושרה התוספת השלישית, וארבע שאלות לפי מה שנדרש באישור המקורי.</p><p><b>המשתתפים:</b> מסמנים בפרוטוקול אילו מארבעת הנתונים הוצגו לדירקטוריון.</p></div>
+    <div class="seg" style="flex:26"><u>20 דקות</u><b>4. תרגיל וסיכום</b><p><b>על המסך:</b> תיק של פרויקט שני, בשני עמודים. לאחר מכן ניסוח הממצא: מה נמצא, מול איזה נוהל או החלטה, מה הסיבה ומה ההשלכה.</p><p><b>המשתתפים:</b> ממלאים בזוגות דף מצב, וקובעים מה ידווח לוועדת הביקורת.</p></div>
+  </div>
+  <div class="outs" data-s="2"><b>התוצרים למשתתפים:</b><span class="chip">דף מצב פרויקט</span><span class="chip">רשימת מסמכים ושאלות</span><span class="chip">תיקי התרגיל וממצא לדוגמה</span></div>
+</section>
+
+<!-- 23 · 4% or 64% -->
+<section class="slide o4" id="s41" data-title="3.4 · חריגה של 4% או של 64%">
+  <style>
+    #s41 .chart{display:flex;align-items:flex-end;justify-content:space-around;height:372px;border-bottom:3px solid #8d8472;padding:0 20px;position:relative}
+    #s41 .cb{width:150px;display:flex;flex-direction:column-reverse;align-items:stretch;position:relative}
+    #s41 .cb i{display:block;height:0;transition:height .9s cubic-bezier(.2,.8,.2,1);background:var(--bc);position:relative;overflow:hidden}
+    #s41 .cb i b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:19px;font-weight:800;font-style:normal;direction:ltr}
+    #s41 .cb.on i,html.static #s41 .cb i{height:var(--h)}
+    #s41 .cb i:last-child{border-radius:8px 8px 0 0}
+    #s41 .cb .tot{position:absolute;left:0;right:0;text-align:center;font-size:25px;font-weight:800;bottom:calc(var(--t) + 6px);opacity:0;transition:opacity .4s .8s}
+    #s41 .cb.on .tot,html.static #s41 .cb .tot{opacity:1}
+    #s41 .lbs{display:flex;justify-content:space-around;padding:6px 20px 0;font-size:18.5px;font-weight:700;text-align:center;line-height:1.25}
+    #s41 .lbs span{width:170px}
+    #s41 .calc{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 16px}
+    #s41 .calc h3{font-size:20px;font-weight:800}
+    #s41 .calc .f{font-size:22px;direction:ltr;text-align:center;margin-top:6px;font-weight:700;color:var(--ink2)}
+    #s41 .calc .f b{font-size:38px;color:var(--cc);font-weight:800}
+  </style>
+  <span class="fict">פרויקט בדוי · במיליוני ש״ח</span>
+  <div class="kick"><span class="tag">3.4</span><span class="part">חלק 1 במפגש · פתיחה, 10 דקות</span></div>
+  <h2>אותו פרויקט: חריגה של 4%, <em>או של 64%?</em></h2>
+  <div class="body" style="margin-top:12px;gap:24px">
+    <div class="col" style="flex:1.15;gap:0">
+      <div class="chart">
+        <div class="cb" data-s="1" style="--t:184px"><span class="tot">80</span><i style="--h:184px;--bc:#1b2d55"><b>80</b></i></div>
+        <div class="cb" data-s="2" style="--t:290px"><span class="tot">126</span><i style="--h:184px;--bc:#1b2d55"><b>80</b></i><i style="--h:46px;--bc:#6d4df2;transition-delay:.5s"><b>+20</b></i><i style="--h:32px;--bc:#8a70ff;transition-delay:.9s"><b>+14</b></i><i style="--h:28px;--bc:#a995ff;transition-delay:1.3s"><b>+12</b></i></div>
+        <div class="cb" data-s="3" style="--t:301px"><span class="tot">131</span><i style="--h:301px;--bc:#f0553a"><b>131</b></i></div>
+      </div>
+      <div class="lbs"><span>התקציב המקורי</span><span>התקציב המעודכן, אחרי שלוש תוספות</span><span>העלות החזויה בסיום</span></div>
+      <div class="def" data-s="3" style="margin-top:10px;font-size:17.5px"><b>עלות חזויה בסיום:</b> הסכום ששולם עד כה, ועוד האומדן לעלות יתרת העבודה. כאן: 101 ועוד 30.</div>
+    </div>
+    <div class="col" style="flex:1;gap:12px">
+      <div class="calc" data-s="4" style="--cc:#5d6a86"><h3>הדיווח של ההנהלה: מול התקציב המעודכן</h3><div class="f">(131 − 126) ÷ 126 = <b>4%</b></div></div>
+      <div class="calc" data-s="5" style="--cc:#d93a45;border-color:#d93a45"><h3>החישוב של המבקר: מול התקציב המקורי</h3><div class="f">(131 − 80) ÷ 80 = <b data-count="64" data-suf="%">64%</b></div></div>
+      <div class="card ac" data-s="6"><h3 style="font-size:19.5px">הממצא שעליו נשענת הבדיקה</h3><p style="font-size:18px">דוח מבקר המדינה מנובמבר 2026 מצא חברות ממשלתיות שאינן מנתחות את העמידה בתקציב המקורי של הפרויקטים, ואינן רואות בתוספות תקציב חריגה. [[tourism|לפרסום על הדוח]].</p></div>
+    </div>
+  </div>
+  <div class="gain" data-s="6" style="margin-top:10px;font-size:19.5px"><i>המשתתפים</i>מחשבים מתיק הפרויקט המודפס את החריגה מול התקציב המקורי. זו הבדיקה הראשונה בדף המצב.</div>
+</section>
+
+<!-- 24 · eight quarters -->
+<section class="slide o4" id="s42" data-title="3.4 · התשלום מול הביצוע, לאורך שמונה רבעונים">
+  <style>
+    #s42 table.t{font-size:17.5px}
+    #s42 table.t td{padding:4.5px 8px;text-align:center}
+    #s42 table.t th{text-align:center;white-space:normal;line-height:1.2;font-size:16px;padding:5px 6px}
+    #s42 svg text{font-family:'Heebo',Arial,sans-serif;font-size:15px;fill:#5d6a86}
+    #s42 .fc{background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:8px 14px;font-size:18px;line-height:1.4}
+    #s42 .fc b.n{font-size:21px;color:var(--ac)}
+    #s42 .lgd{display:flex;gap:18px;font-size:17px;font-weight:700;justify-content:center}
+    #s42 .lgd i{display:inline-block;width:26px;height:5px;border-radius:3px;vertical-align:4px;margin-inline-end:6px}
+  </style>
+  <span class="fict">פרויקט בדוי · במיליוני ש״ח</span>
+  <div class="kick"><span class="tag">3.4</span><span class="part">חלק 2 במפגש · 15 דקות</span></div>
+  <h2>האם התשלום <em>מקדים את הביצוע?</em></h2>
+  <p class="sub"><b>שיעור התשלום:</b> התשלום המצטבר חלקי התקציב המאושר. <b>שיעור הביצוע:</b> חלק העבודה שהושלם, לפי אישור המפקח.</p>
+  <div class="body" style="margin-top:10px;gap:20px">
+    <div class="col" style="width:476px;flex:none;gap:8px">
+      <table class="t" data-s="1"><thead><tr><th>רבעון</th><th>תקציב מאושר</th><th>שולם במצטבר</th><th>שיעור התשלום</th><th>שיעור הביצוע</th></tr></thead><tbody>
+        <tr><td>1</td><td>80</td><td>6</td><td>8%</td><td>8%</td></tr>
+        <tr><td>2</td><td>80</td><td>14</td><td>18%</td><td>18%</td></tr>
+        <tr><td>3</td><td>100</td><td>26</td><td>26%</td><td>27%</td></tr>
+        <tr data-h="4"><td>4</td><td>100</td><td>40</td><td><b>40%</b></td><td><b>36%</b></td></tr>
+        <tr><td>5</td><td>114</td><td>56</td><td>49%</td><td>44%</td></tr>
+        <tr><td>6</td><td>114</td><td>72</td><td>63%</td><td>53%</td></tr>
+        <tr><td>7</td><td>126</td><td>88</td><td>70%</td><td>61%</td></tr>
+        <tr><td>8</td><td>126</td><td>101</td><td>80%</td><td>68%</td></tr>
+      </tbody></table>
+      <div class="fc" data-s="5"><b>עלות חזויה בסיום:</b> 101 ששולמו ועוד אומדן של 30 ליתרה: <b class="n">131</b>.<br><b>בדיקת סבירות:</b> 68% מהעבודה עלו 101. בקצב זה הפרויקט כולו יעלה 101 ÷ 68%, כלומר <b class="n">149</b>. הפער בין 131 ל-149 דורש הסבר.</div>
+    </div>
+    <div class="col grow" style="gap:4px">
+      <div class="lgd"><span data-s="2"><i style="background:#0f9d90"></i>שיעור הביצוע</span><span data-s="3"><i style="background:#f0553a"></i>שיעור התשלום</span></div>
+      <svg viewBox="0 0 660 338" style="width:100%;flex:1;min-height:0" data-s="1" class="fx-none">
+        <g stroke="#ddd5c4" stroke-width="1.5"><line x1="60" y1="300" x2="630" y2="300" stroke="#8d8472" stroke-width="2.5"/><line x1="60" y1="230" x2="630" y2="230"/><line x1="60" y1="160" x2="630" y2="160"/><line x1="60" y1="90" x2="630" y2="90"/><line x1="60" y1="20" x2="630" y2="20"/></g>
+        <g text-anchor="end"><text x="52" y="305">0%</text><text x="52" y="235">25%</text><text x="52" y="165">50%</text><text x="52" y="95">75%</text><text x="52" y="25">100%</text></g>
+        <g text-anchor="middle"><text x="70" y="324">1</text><text x="150" y="324">2</text><text x="230" y="324">3</text><text x="310" y="324">4</text><text x="390" y="324">5</text><text x="470" y="324">6</text><text x="550" y="324">7</text><text x="630" y="324">8</text></g>
+        <polygon data-s="4" class="fx-none" points="310,188 390,162.8 470,123.6 550,104 630,76 630,109.6 550,129.2 470,151.6 390,176.8 310,199.2" fill="#f0553a" opacity=".16"/>
+        <g data-s="2" class="fx-none"><polyline class="draw" pathLength="1" fill="none" stroke="#0f9d90" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="70,277.6 150,249.6 230,224.4 310,199.2 390,176.8 470,151.6 550,129.2 630,109.6"/></g>
+        <g data-s="3" class="fx-none"><polyline class="draw" pathLength="1" fill="none" stroke="#f0553a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="70,279 150,251 230,227.2 310,188 390,162.8 470,123.6 550,104 630,76"/></g>
+        <g data-s="4" class="fx-none"><circle cx="310" cy="188" r="11" fill="none" stroke="#d93a45" stroke-width="4"/><line x1="310" y1="176" x2="310" y2="66" stroke="#d93a45" stroke-width="2" stroke-dasharray="5 5"/><rect x="186" y="34" width="248" height="34" rx="9" fill="#d93a45"/><text x="310" y="57" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700" direction="rtl">רבעון 4: התשלום עקף את הביצוע</text>
+          <text x="622" y="66" text-anchor="end" style="fill:#d93a45;font-size:17px;font-weight:800">80%</text><text x="622" y="134" text-anchor="end" style="fill:#0b6f66;font-size:17px;font-weight:800">68%</text></g>
+      </svg>
+      <div style="text-align:center;font-size:15.5px;color:var(--mut)">רבעון</div>
+    </div>
+  </div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>שיטת הערך המזוכה (Earned Value) לבקרת פרויקטים משווה בין העלות בפועל לבין ערך העבודה שבוצעה. עלות חזויה בסיום: העלות בפועל, ועוד האומדן ליתרה. [[evm|המקור: מדריך ההדרכה של משרד האנרגיה האמריקאי, מודול 6]].</span></div>
+</section>
+
+<!-- 25 · decision to continue -->
+<section class="slide o4" id="s43" data-title="3.4 · ההחלטה להמשיך: ארבע שאלות על הפרוטוקול">
+  <style>
+    #s43 .paper{font-size:18.5px;line-height:1.5;padding:16px 22px}
+    #s43 .paper h4{font-size:19.5px;margin-top:4px}
+    #s43 mark{background:none;transition:background .5s;border-radius:4px;padding:0 2px}
+    #s43 .lit mark,#s43 mark.lit{background:#ffc9c9;text-decoration:line-through;text-decoration-color:#d93a45}
+    #s43 .qr{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:8px 14px}
+    #s43 .qr>b{flex:none;width:34px;height:34px;border-radius:10px;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:18px}
+    #s43 .qr div{flex:1;font-size:18.5px;line-height:1.3}
+    #s43 .qr div u{text-decoration:none;font-weight:800;display:block}
+    #s43 .qr .chip{flex:none;font-size:16px}
+    #s43 .sunk{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;text-align:center}
+    #s43 .sunk div{border-radius:13px;padding:8px 10px;font-size:17.5px;line-height:1.3}
+    #s43 .sunk b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+  </style>
+  <span class="fict">חברה ומסמכים בדויים · במיליוני ש״ח</span>
+  <div class="kick"><span class="tag">3.4</span><span class="part">חלק 3 במפגש · 15 דקות</span></div>
+  <h2>ההחלטה להמשיך: <em>מה הוצג לדירקטוריון?</em></h2>
+  <div class="body" style="margin-top:12px;gap:20px">
+    <div class="col" style="width:440px;flex:none;gap:10px">
+      <div class="paper grow">
+        <div class="hd"><span>פרוטוקול ישיבת דירקטוריון</span><span>ישיבה 7</span></div>
+        <h4>סעיף 4: תוספת תקציב שלישית לפרויקט</h4>
+        <p>מנהל הפרויקט הציג בקשה לתוספת של 12 מיליון ש״ח להשלמת העבודות.</p>
+        <p style="margin-top:6px" data-on="5"><mark>עד כה הושקעו בפרויקט 88 מיליון ש״ח, ולכן אין היגיון לעצור אותו בשלב זה.</mark></p>
+        <p style="margin-top:6px"><b>הוחלט:</b> לאשר את התוספת. התקציב המעודכן: 126 מיליון ש״ח.</p>
+      </div>
+      <div class="sunk" data-s="5"><div style="background:#ece6d9;color:#8d8472"><b>88</b>שולם. אינו משתנה בשום החלטה</div><span style="font-size:22px;font-weight:800;color:var(--mut)">מול</span><div style="background:var(--acbg);color:#3d2aa8"><b>43</b>עלות ההשלמה, מול התועלת הצפויה</div></div>
+    </div>
+    <div class="col grow" style="gap:8px">
+      <div style="font-size:17px;font-weight:800;color:var(--mut)">ארבעת הנתונים שנדרשו באישור המקורי של הפרויקט. האם הוצגו גם הפעם?</div>
+      <div class="qr" data-s="1"><b>1</b><div><u>עלות הסיום</u>כמה עוד יעלה הפרויקט, ומי אמד את הסכום?</div><span class="chip warn">הוצג סכום, בלי אומדן מפורט</span></div>
+      <div class="qr" data-s="2"><b>2</b><div><u>התועלת</u>האם התועלת שהוצגה באישור המקורי עדיין צפויה?</div><span class="chip bad">לא הוצג</span></div>
+      <div class="qr" data-s="3"><b>3</b><div><u>לוח הזמנים</u>מתי יושלם הפרויקט, לפי המצב היום?</div><span class="chip bad">לא הוצג</span></div>
+      <div class="qr" data-s="4"><b>4</b><div><u>חלופה של עצירה או צמצום</u>מה העלות ומה התועלת של כל חלופה?</div><span class="chip bad">לא הוצג</span></div>
+      <div class="def" data-s="5" style="font-size:18px"><b>עלות שקועה:</b> סכום שכבר הוצא ולא יוחזר בשום החלטה. לכן ההחלטה נבחנת רק לפי מה שעוד ישולם (131 פחות 88: 43) מול התועלת שעוד תתקבל. הסכום שכבר הושקע אינו נימוק להמשיך.</div>
+    </div>
+  </div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>[[staw|Staw (1976)]]: מי שאחראי להחלטה שנכשלה נוטה להקצות לה משאבים נוספים. [[arkes|Arkes ו-Blumer (1985)]]: הנטייה להמשיך במהלך גוברת לאחר שכבר הושקע בו כסף, גם כשההמשך אינו כדאי.</span></div>
+</section>
+
+<!-- 26 · status sheet and outputs -->
+<section class="slide o4" id="s44" data-title="3.4 · התוצרים למשתתפים: דף מצב פרויקט">
+  <style>
+    #s44 table.t{font-size:19px}
+    #s44 table.t td{padding:9px 10px}
+    #s44 table.t th{background:#4a34b8}
+    #s44 .res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+    #s44 .res div{border-radius:11px;background:var(--acbg);padding:7px 8px;text-align:center;font-size:18px;line-height:1.3}
+    #s44 .res b{display:block;font-size:28px;font-weight:800;color:#4a34b8}
+    #s44 .rep{margin-top:8px;border:2px solid var(--bad);background:var(--badbg);border-radius:11px;padding:9px 12px;font-size:18.5px;font-weight:700;color:#8a1c25}
+    #s44 .bd{font-size:19.5px;line-height:1.45}
+  </style>
+  <span class="fict">הנתונים בדף: הפרויקט הבדוי</span>
+  <div class="kick"><span class="tag">3.4</span><span class="part">נשלחים למשתתפים באותו יום, כקבצים לעריכה</span></div>
+  <h2>התוצרים למשתתפים: <em>דף מצב פרויקט</em></h2>
+  <div class="body" style="gap:18px;margin-top:14px">
+    <div class="sheet" style="flex:1.5"><div class="rb">דף מצב פרויקט<small>עמוד אחד, לכל פרויקט</small></div>
+      <div class="bd" style="padding:10px 14px">
+        <table class="t" data-s="1"><thead><tr><th>חמישה מספרים</th><th class="num">הערך</th><th>המסמך שממנו לוקחים אותו</th></tr></thead><tbody>
+          <tr><td>תקציב מקורי</td><td class="num">80</td><td>החלטת הדירקטוריון על אישור הפרויקט</td></tr>
+          <tr><td>תקציב מעודכן</td><td class="num">126</td><td>שלוש החלטות הדירקטוריון על תוספות</td></tr>
+          <tr><td>תשלום מצטבר</td><td class="num">101</td><td>חשבונות הקבלן שאושרו לתשלום</td></tr>
+          <tr><td>שיעור הביצוע</td><td class="num">68%</td><td>דוח המפקח על הפרויקט</td></tr>
+          <tr><td>אומדן ליתרת העבודה</td><td class="num">30</td><td>אומדן מנהל הפרויקט</td></tr>
+        </tbody></table>
+        <div class="res" data-s="2" style="margin-top:12px"><div><b>64%</b>חריגה מול התקציב המקורי</div><div><b>80% מול 68%</b>שיעור התשלום מול שיעור הביצוע</div><div><b>131 מול 126</b>עלות חזויה בסיום מול התקציב</div></div>
+        <div class="rep" data-s="3" style="margin-top:12px">הסף לדיווח נקבע לפי נוהלי החברה. בדוגמה: הפרויקט מדווח לוועדת הביקורת.</div>
+      </div></div>
+    <div class="col" style="flex:1;gap:14px">
+      <div class="sheet" data-s="4"><div class="rb">רשימת מסמכים ושאלות<small>לפתיחת הביקורת</small></div>
+        <div class="bd"><h5>המסמכים שמבקשים ממנהל הפרויקט</h5>החלטות התקציב, החוזה עם הקבלן, חשבונות חלקיים, דוחות המפקח ולוח הזמנים המעודכן.<h5>ארבע השאלות על כל תוספת תקציב</h5>עלות הסיום, התועלת, לוח הזמנים והחלופות.</div>
+        <div class="ft">מתאים לפרויקטי בינוי, תשתית ומחשוב.</div></div>
+      <div class="sheet grow" data-s="5"><div class="rb">תיקי התרגיל וממצא לדוגמה<small>עם פתרון מלא</small></div>
+        <div class="bd">שני הפרויקטים הבדויים עם הפתרון המלא, והממצא שנכתב בהרצאה. משמשים דוגמה למילוי הדף בפרויקט של החברה.</div></div>
+    </div>
+  </div>
+  <div class="gain" data-s="5" style="margin-top:14px"><i>התועלת למבקר</i>דף אחד שמרכז את מצב הפרויקט, עם מקור לכל מספר, ומוכן להצגה לוועדת הביקורת.</div>
+</section>

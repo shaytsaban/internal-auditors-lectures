@@ -1,0 +1,4 @@
+.DS_Store
+src/shots.sh
+src/check.sh
+__pycache__/

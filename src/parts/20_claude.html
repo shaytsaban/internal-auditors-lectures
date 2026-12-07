@@ -1,0 +1,205 @@
+<!-- 4 · opener 3.1 -->
+<section class="slide dark o1 op" id="op1" data-title="3.1 · שימוש ב-Claude בעבודת הביקורת">
+  <div class="orb bleed" style="width:240px;height:240px;left:-90px;bottom:-110px;background:radial-gradient(circle at 60% 40%,#59d9c9,#0f9d90 70%);opacity:.6"></div>
+  <div class="oph"><div class="bignum">3.1</div><div><div class="kick">אפשרות ראשונה · הכלי: Claude</div><h1>שימוש ב-Claude בעבודת הביקורת</h1></div></div>
+  <p class="sub"><b>מטרת המפגש:</b> להראות כיצד Claude מקצר שלוש משימות שחוזרות בכל ביקורת: הפקת רשימת בקרות מתוך נוהל, הכנת תוכנית ביקורת וניסוח ממצא. לצד כל משימה מוצגת הדרך לבדוק את התוצאה לפני שמסתמכים עליה.</p>
+  <div class="lab">מהלך המפגש, 60 דקות</div>
+  <div class="tl stg" data-s="1">
+    <div class="seg" style="flex:24"><u>10 דקות</u><b>1. פתיחה</b><p><b>על המסך:</b> נוהל התקשרויות בדוי של חברה ממשלתית, 40 עמודים, ושתי רשימות של הבקרות שהוא קובע: אחת הוכנה ידנית, והשנייה ב-Claude.</p><p><b>המשתתפים:</b> משווים בין הרשימות ומאתרים אילו בקרות חסרות בכל אחת.</p></div>
+    <div class="seg" style="flex:26"><u>20 דקות</u><b>2. מנוהל לרשימת בקרות</b><p><b>על המסך:</b> העלאת הנוהל ל-Claude והפקת רשימה של כל הבקרות, כל אחת עם מספר הסעיף שבו היא כתובה. חמש מהן נבדקות מול הנוהל.</p><p><b>המשתתפים:</b> פותחים בנוהל המודפס כל סעיף שצוין, ומסמנים: כתוב כפי שצוטט, כתוב אחרת, או לא נמצא.</p></div>
+    <div class="seg" style="flex:26"><u>20 דקות</u><b>3. תוכנית ביקורת וממצא</b><p><b>על המסך:</b> טיוטת תוכנית ביקורת לרכש בשלוש בקשות. אחריה, רשימות גולמיות מבדיקת הזמנות הופכות לממצא כתוב.</p><p><b>המשתתפים:</b> בודקים כל טיוטה מול [[iia|תקן 13.6 של IIA]]: קריטריון, משימה ושיטה לכל בדיקה.</p></div>
+    <div class="seg" style="flex:24"><u>10 דקות</u><b>4. תרגיל וסיכום</b><p><b>על המסך:</b> הנחיה חלשה, מודפסת על דף. שתי הנחיות ששכתבו המשתתפים מורצות ב-Claude.</p><p><b>המשתתפים:</b> משכתבים את ההנחיה בזוגות, לפי ארבעה רכיבים.</p></div>
+  </div>
+  <div class="outs" data-s="2"><b>התוצרים למשתתפים:</b><span class="chip">עשר הנחיות מוכנות</span><span class="chip">דף כללים לשימוש</span><span class="chip">תיק הדוגמה</span></div>
+</section>
+
+<!-- 5 · procedure to control list -->
+<section class="slide o1" id="s11" data-title="3.1 · מנוהל של 40 עמודים לרשימת בקרות">
+  <style>
+    #s11 .toc-l{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;font-size:17px}
+    #s11 .toc-l b{color:var(--mut)}#s11 .toc-l i{font-style:normal;color:var(--mut)}
+    #s11 .msg{font-size:18px;line-height:1.38}#s11 .msg.user{padding:8px 13px}#s11 .win .in{padding:10px 14px;gap:8px}
+    #s11 table.t{font-size:17px}#s11 table.t td{padding:3.5px 10px}#s11 table.t th{padding:4px 10px}
+  </style>
+  <span class="fict">חברה ומסמכים בדויים</span>
+  <div class="kick"><span class="tag">3.1</span><span class="part">חלק 2 במפגש · 20 דקות</span></div>
+  <h2>מנוהל של 40 עמודים <em>לרשימת בקרות עם מספרי סעיפים</em></h2>
+  <div class="body" style="margin-top:12px">
+    <div class="col" style="width:345px;flex:none;gap:10px">
+      <div class="paper stack" style="margin-left:14px;padding:14px 18px">
+        <div class="hd"><span>נתיבי הדרום בע״מ</span><span>נוהל 12.04</span></div>
+        <h4>נוהל התקשרויות ורכש</h4>
+        <div class="toc-l">
+          <b>4</b><span>הצעות מחיר</span><i>עמ׳ 11</i>
+          <b>5</b><span>ועדת המכרזים</span><i>עמ׳ 15</i>
+          <b>6</b><span>הפרדת תפקידים</span><i>עמ׳ 19</i>
+          <b>7</b><span>פטור ממכרז</span><i>עמ׳ 23</i>
+          <b>8</b><span>אישור תשלום</span><i>עמ׳ 28</i>
+          <b>9</b><span>ארכיון ושמירת מסמכים</span><i>עמ׳ 34</i>
+        </div>
+      </div>
+      <div class="def" style="margin-top:8px;font-size:17.5px"><b>בקרה:</b> פעולה שהנוהל מחייב כדי למנוע טעות או חריגה, למשל אישור של גורם נוסף.<br><b>הנחיה:</b> הטקסט שמקלידים ל-Claude כדי לקבל ממנו עבודה.</div>
+    </div>
+    <div class="win claude grow">
+      <div class="bar"><svg class="spark"><use href="#spark"/></svg>Claude<small>מוצג מהחשבון של המרצה</small></div>
+      <div class="in">
+        <div class="msg user" data-s="1"><div class="att"><i>PDF</i>נוהל התקשרויות ורכש<small>40 עמודים</small></div><div data-type="מצורף נוהל ההתקשרויות של החברה. הפק רשימה של כל הבקרות שבנוהל, ולכל אחת ציין את מספר הסעיף, מה נדרש ומי מבצע. אל תוסיף בקרה שאינה כתובה בנוהל."></div></div>
+        <div class="msg ai" data-s="2"><svg class="spark" style="margin-top:3px"><use href="#spark"/></svg><div class="tx">בנוהל נמצאו 23 בקרות. להלן חמש מהן, עם מספר הסעיף שבו כל אחת כתובה:
+          <table class="t sm" style="margin-top:6px"><thead><tr><th>סעיף</th><th>הבקרה</th><th>מי מבצע</th></tr></thead><tbody class="stg">
+            <tr><td class="num">4.2</td><td>שלוש הצעות מחיר לכל רכישה מעל 50,000 ש״ח</td><td>מנהל הרכש</td></tr>
+            <tr><td class="num">5.1</td><td>אישור ועדת המכרזים להתקשרות מעל 200,000 ש״ח</td><td>ועדת המכרזים</td></tr>
+            <tr><td class="num">6.3</td><td>מי שהזמין אינו מאשר את התשלום</td><td>חשב החברה</td></tr>
+            <tr><td class="num">7.4</td><td>פטור ממכרז מאושר על ידי המנכ״ל</td><td>המנכ״ל</td></tr>
+            <tr><td class="num">9.2</td><td>בחינה שנתית של התקשרויות עם ספק יחיד</td><td>מנהל הרכש</td></tr>
+          </tbody></table></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="gain" data-s="3" style="margin-top:10px;font-size:19.5px"><i>התוצאה</i>רשימת בקרות ראשונית מתקבלת בתוך דקות, ולכל בקרה מצוין הסעיף שעליו היא נשענת. הרשימה היא טיוטה, ולכן השלב הבא הוא אימות מול הנוהל.</div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>הנוהל הבדוי ערוך במבנה של נוהל התקשרויות בתאגיד ממשלתי, שעליו חלים [[tender|חוק חובת המכרזים, התשנ״ב-1992]] ו[[tenderreg|תקנות חובת המכרזים, התשנ״ג-1993]]: הצעות מחיר, ועדת מכרזים ופטור ממכרז.</span></div>
+</section>
+
+<!-- 6 · verification -->
+<section class="slide o1" id="s12" data-title="3.1 · אימות הרשימה מול הנוהל">
+  <style>
+    #s12 .vr{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:7px 14px;font-size:18.5px;line-height:1.3;min-height:58px;transition:border-color .4s,box-shadow .4s}
+    #s12 .vr b.no{flex:none;width:42px;height:40px;border-radius:11px;background:var(--acbg);color:#0b6f66;display:grid;place-items:center;font-size:17.5px;direction:ltr}
+    #s12 .vr span.tx{flex:1}
+    #s12 .vr.lit{border-color:var(--ac);box-shadow:0 0 0 4px rgba(15,157,144,.16)}
+    #s12 .vr .stamp{flex:none;font-size:16px}
+    #s12 .paper{font-size:17.5px;line-height:1.36;padding:11px 18px}#s12 .paper .cl{margin-top:5px}
+    #s12 mark{background:none;color:inherit;transition:background .5s,color .5s;border-radius:4px;padding:0 2px}
+    #s12 .cl.lit mark{background:#ffd08a;font-weight:700}
+    #s12 .miss{border:2px dashed var(--bad);border-radius:10px;padding:4px 10px;color:#a2202a;font-weight:700;font-size:16.5px;margin-top:6px;line-height:1.3;background:var(--badbg)}
+    #s12 .col>.lb{font-size:17px;font-weight:800;color:var(--mut)}
+  </style>
+  <span class="fict">חברה ומסמכים בדויים</span>
+  <div class="kick"><span class="tag">3.1</span><span class="part">חלק 2 במפגש · המשתתפים בודקים בנוהל המודפס</span></div>
+  <h2>אימות: כל בקרה ברשימה <em>נבדקת מול לשון הנוהל</em></h2>
+  <div class="body" style="margin-top:10px;gap:20px">
+    <div class="col" style="flex:.86;gap:8px">
+      <div class="lb">הרשימה ש-Claude הפיק</div>
+      <div class="vr" data-h="1" data-hu="2"><b class="no">4.2</b><span class="tx">שלוש הצעות מחיר לכל רכישה מעל 50,000 ש״ח</span><span class="stamp ok" data-s="1">כתוב כפי שצוטט</span></div>
+      <div class="vr" data-h="2" data-hu="3"><b class="no">5.1</b><span class="tx">אישור ועדת המכרזים להתקשרות מעל 200,000 ש״ח</span><span class="stamp ok" data-s="2">כתוב כפי שצוטט</span></div>
+      <div class="vr" data-h="2" data-hu="3"><b class="no">6.3</b><span class="tx">מי שהזמין אינו מאשר את התשלום</span><span class="stamp ok" data-s="2">כתוב כפי שצוטט</span></div>
+      <div class="vr" data-h="3" data-hu="4"><b class="no">7.4</b><span class="tx">פטור ממכרז מאושר על ידי המנכ״ל</span><span class="stamp warn" data-s="3">כתוב אחרת</span></div>
+      <div class="vr" data-h="4" data-hu="5"><b class="no">9.2</b><span class="tx">בחינה שנתית של התקשרויות עם ספק יחיד</span><span class="stamp bad" data-s="4">לא נמצא</span></div>
+    </div>
+    <div class="col" style="flex:1.14;gap:8px">
+      <div class="lb">הנוהל המודפס, הסעיפים שצוינו</div>
+      <div class="paper grow">
+        <div class="hd"><span>נוהל 12.04 · התקשרויות ורכש</span><span>40 עמודים</span></div>
+        <div class="cl" data-h="1" data-hu="2"><b class="no">4.2</b><span>רכישה שסכומה עולה על 50,000 ש״ח תבוצע רק לאחר קבלת שלוש הצעות מחיר לפחות.</span></div>
+        <div class="cl" data-h="2" data-hu="3"><b class="no">5.1</b><span>התקשרות שסכומה עולה על 200,000 ש״ח טעונה אישור של ועדת המכרזים.</span></div>
+        <div class="cl" data-h="2" data-hu="3"><b class="no">6.3</b><span>עובד שהזמין טובין או שירות לא יאשר את התשלום עבורם.</span></div>
+        <div class="cl" data-h="3" data-hu="4"><b class="no">7.4</b><span>פטור ממכרז יאושר על ידי <mark>ועדת המכרזים</mark>, ובסכום שמעל 100,000 ש״ח <mark>גם</mark> על ידי המנכ״ל.</span></div>
+        <div class="cl" data-h="4" data-hu="5"><b class="no">9</b><span>ארכיון ושמירת מסמכים. 9.1 שמירה לשבע שנים. 9.2 תכולת תיק ההתקשרות.</span></div>
+        <div class="miss" data-s="4">אין בנוהל סעיף על ספק יחיד. Claude הוסיף בקרה שאינה כתובה במסמך.</div>
+      </div>
+    </div>
+  </div>
+  <div class="gain" data-s="5" style="margin-top:10px;font-size:19.5px"><i>התוצאה</i>מחמש בקרות, שלוש אומתו, אחת תוקנה לפי לשון הנוהל ואחת הוסרה. רק רשימה שאומתה נכנסת לניירות העבודה של הביקורת.</div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>[[guide|מדריך מערך הדיגיטל הלאומי לשימוש אחראי בבינה מלאכותית]] (מאי 2026), נספח ד׳, קו מנחה 9: אין להניח שהתוכן נכון בלי לבדוק אותו. המדריך מציין שתוצאות של מודלים כוללות לעיתים ציטוטי מקורות לא מדויקים, ואף מומצאים. דוגמה: [[deloitte|דוח ייעוץ לממשלת אוסטרליה, 2025]], שכלל מראי מקום שגויים.</span></div>
+</section>
+
+<!-- 7 · three requests -->
+<section class="slide o1" id="s13" data-title="3.1 · תוכנית ביקורת בשלוש בקשות, מול תקן 13.6">
+  <style>
+    #s13 .rq{flex:1;display:flex;flex-direction:column;gap:7px;min-width:0}
+    #s13 .rq>u{text-decoration:none;font-weight:800;font-size:19px;color:var(--ink)}
+    #s13 .rq>u b{background:var(--ac);color:#fff;border-radius:8px;padding:0 9px;margin-inline-end:6px}
+    #s13 .msg.user{font-size:18px;margin:0;max-width:100%;width:100%;min-height:92px}
+    #s13 .paper{font-size:20.5px;line-height:1.5;flex:1;padding:14px 18px}
+    #s13 .paper b{color:var(--ink)}
+    #s13 .lamps{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+  </style>
+  <span class="fict">חברה ומסמכים בדויים</span>
+  <div class="kick"><span class="tag">3.1</span><span class="part">חלק 3 במפגש · 20 דקות</span></div>
+  <h2>תוכנית ביקורת לרכש בשלוש בקשות, <em>מול תקן 13.6</em></h2>
+  <div class="def" style="margin-top:8px;flex:none;font-size:18px"><b>אמת המידה:</b> [[iia|תקני הביקורת הפנימית הגלובליים של IIA]], לשכת המבקרים הפנימיים העולמית (2024), תקן 13.6, תוכנית עבודה. התקן דורש שהתוכנית תציין <b>קריטריונים</b> להערכה, <b>משימות</b>, <b>שיטות וכלים</b>, ואת המבקרים שיבצעו כל משימה. שלושת הראשונים נבדקים בכל טיוטה.</div>
+  <div class="body" style="gap:16px;margin-top:10px">
+    <div class="rq" data-s="1"><u><b>1</b>בקשה כללית</u>
+      <div class="msg user">הכן תוכנית ביקורת לרכש.</div><div class="arrow-d">↓</div>
+      <div class="paper">1. לבדוק את תהליך הרכש.<br>2. לבדוק הצעות מחיר.<br>3. לבדוק אישורי תשלום.</div>
+      <div class="lamps"><span class="lamp">קריטריון</span><span class="lamp y">משימה</span><span class="lamp">שיטה</span></div></div>
+    <div class="rq" data-s="2"><u><b>2</b>הנוהל מצורף לבקשה</u>
+      <div class="msg user"><div class="att" style="font-size:14.5px;padding:2px 8px"><i>PDF</i>נוהל התקשרויות ורכש</div><br>הכן תוכנית ביקורת לפי סעיפי הנוהל המצורף.</div><div class="arrow-d">↓</div>
+      <div class="paper"><b>בדיקה 1:</b> קבלת שלוש הצעות מחיר ברכישה מעל 50,000 ש״ח.<br><b>קריטריון:</b> סעיף 4.2 בנוהל.</div>
+      <div class="lamps"><span class="lamp y">קריטריון</span><span class="lamp y">משימה</span><span class="lamp">שיטה</span></div></div>
+    <div class="rq" data-s="3"><u><b>3</b>בתוספת סיכונים וגודל מדגם</u>
+      <div class="msg user">הוסף לכל בדיקה את הסיכון, את שיטת הבדיקה ואת גודל המדגם.</div><div class="arrow-d">↓</div>
+      <div class="paper"><b>בדיקה 1</b> · <b>קריטריון:</b> סעיף 4.2.<br><b>סיכון:</b> העדפת ספק.<br><b>שיטה:</b> דגימה של 25 הזמנות מעל 50,000 ש״ח, והשוואה לתיק ההצעות.</div>
+      <div class="lamps"><span class="lamp y">קריטריון</span><span class="lamp y">משימה</span><span class="lamp y">שיטה</span></div></div>
+  </div>
+  <div class="gain" data-s="4" style="margin-top:10px;font-size:19.5px"><i>המשך החלק</i>באותה שיטה, רשימות גולמיות מבדיקת ההזמנות הופכות לממצא כתוב. הממצא נבדק מול תקן 14.2: מה הקריטריון, ומה המצב שנמצא בפועל.</div>
+</section>
+
+<!-- 8 · exercise -->
+<section class="slide o1" id="s14" data-title="3.1 · התרגיל: ארבעת רכיבי ההנחיה">
+  <style>
+    #s14 .weak{font-size:28px;font-weight:800;text-align:center;padding:13px 8px;border:2px dashed #c9c0ad;border-radius:12px;margin:8px 0 12px;background:#fbf8f1}
+    #s14 .ck{display:flex;align-items:center;gap:12px;font-size:19.5px;padding:6px 4px;font-weight:700}
+    #s14 .ck i{width:26px;height:26px;border-radius:7px;border:2.5px solid #b9ad96;flex:none;display:grid;place-items:center;font-style:normal;color:transparent;font-size:17px;transition:all .4s}
+    #s14 .ck.lit i{background:var(--kc);border-color:var(--kc);color:#fff}
+    #s14 .ck small{font-weight:400;color:var(--mut);font-size:16.5px}
+    #s14 .pc{border-radius:12px;padding:8px 14px;font-size:19.5px;line-height:1.4;margin-bottom:8px;border-right:7px solid var(--kc);background:var(--kb)}
+    #s14 .pc u{text-decoration:none;display:block;font-size:15px;font-weight:800;color:var(--kc)}
+  </style>
+  <div class="kick"><span class="tag">3.1</span><span class="part">חלק 4 במפגש · תרגיל בזוגות, 10 דקות</span></div>
+  <h2>התרגיל: שכתוב הנחיה לפי <em>ארבעה רכיבים</em></h2>
+  <div class="body" style="margin-top:12px">
+    <div class="col" style="width:440px;flex:none">
+      <div class="paper grow">
+        <div class="hd"><span>דף תרגיל 1</span><span>מודפס לכל זוג</span></div>
+        <div style="font-size:18px">ההנחיה הנתונה:</div>
+        <div class="weak">״תכין תוכנית ביקורת לרכש״</div>
+        <div style="font-size:18px;margin-bottom:2px">יש לשכתב אותה כך שתכלול ארבעה רכיבים:</div>
+        <div class="ck" data-h="1" style="--kc:#0f9d90"><i>✓</i>מסמך מצורף <small>המקור שעליו התשובה נשענת</small></div>
+        <div class="ck" data-h="2" style="--kc:#6d4df2"><i>✓</i>משימה <small>מה נדרש, במפורש</small></div>
+        <div class="ck" data-h="3" style="--kc:#c98300"><i>✓</i>מבנה התשובה <small>טבלה, ואילו עמודות</small></div>
+        <div class="ck" data-h="4" style="--kc:#f0553a"><i>✓</i>מראי מקום <small>הסעיף שבו הדבר כתוב</small></div>
+      </div>
+    </div>
+    <div class="win claude grow">
+      <div class="bar"><svg class="spark"><use href="#spark"/></svg>Claude<small>הנחיה ששכתב אחד הזוגות</small></div>
+      <div class="in">
+        <div class="pc" data-s="1" style="--kc:#0f9d90;--kb:#dff5f2"><u>מסמך מצורף</u><span class="att" style="margin:2px 0 0 8px;font-size:15px;padding:2px 8px"><i>PDF</i>נוהל התקשרויות ורכש</span>מצורף נוהל ההתקשרויות של החברה.</div>
+        <div class="pc" data-s="2" style="--kc:#6d4df2;--kb:#ece8ff"><u>משימה</u>הכן תוכנית ביקורת לתהליך הרכש, עם בדיקה אחת לכל בקרה מרכזית בנוהל.</div>
+        <div class="pc" data-s="3" style="--kc:#c98300;--kb:#fff0d2"><u>מבנה התשובה</u>הצג בטבלה: הבדיקה, הקריטריון, הסיכון, שיטת הבדיקה וגודל המדגם.</div>
+        <div class="pc" data-s="4" style="--kc:#f0553a;--kb:#ffe7e1"><u>מראי מקום</u>ליד כל בדיקה ציין את מספר הסעיף בנוהל. אם אין בנוהל סעיף מתאים, כתוב זאת במפורש.</div>
+      </div>
+    </div>
+  </div>
+  <div class="gain" data-s="5" style="margin-top:10px;font-size:19.5px"><i>הסיכום</i>שתי הנחיות של משתתפים מורצות ב-Claude על המסך, והקבוצה משווה בין התוצאות. לאחר מכן עוברים על דף הכללים לשימוש.</div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>[[guide|מדריך מערך הדיגיטל הלאומי]], נספח ד׳, קו מנחה 8: מומלץ לכתוב הנחיות מדויקות ומלאות, שכוללות במפורש את המשימה המבוקשת מהכלי, כדי להגביר את הסיכוי לתוצאה מדויקת ורלוונטית.</span></div>
+</section>
+
+<!-- 9 · outputs 3.1 -->
+<section class="slide o1" id="s15" data-title="3.1 · התוצרים למשתתפים">
+  <style>
+    #s15 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    #s15 .no,#s15 .yes{border-radius:10px;padding:8px 11px;font-size:17.5px;line-height:1.4}
+    #s15 .no{background:var(--badbg);color:#7c1820}#s15 .yes{background:var(--okbg);color:#0d5a31}
+    #s15 .no b,#s15 .yes b{display:block;font-size:16px}
+    #s15 .bd{font-size:19px}
+    #s15 .fl{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1.5px solid #f0eadc;font-size:18.5px}
+    #s15 .fl i{font-style:normal;font-size:12.5px;font-weight:800;color:#fff;border-radius:5px;padding:3px 6px;flex:none}
+  </style>
+  <div class="kick"><span class="tag">3.1</span><span class="part">נשלחים למשתתפים באותו יום, כקבצים לעריכה</span></div>
+  <h2>התוצרים למשתתפים: <em>שימוש ב-Claude בעבודת הביקורת</em></h2>
+  <div class="body" style="gap:18px;margin-top:14px">
+    <div class="sheet" data-s="1" style="flex:1.05"><div class="rb">עשר הנחיות מוכנות<small>להעתקה</small></div>
+      <div class="bd"><p style="color:var(--ink2);margin-bottom:6px">עשר הנחיות, מסודרות לפי שלבי הביקורת.</p><h5>בתכנון</h5><ul><li>תוכנית ביקורת</li><li>רשימת בקרות מתוך נוהל</li><li>רשימת מסמכים לבקשה</li><li>שאלות לראיון</li></ul>
+        <h5>בביצוע</h5><ul><li>סיכום פרוטוקול</li><li>השוואה בין שתי גרסאות של נוהל</li></ul>
+        <h5>בדיווח</h5><ul><li>ממצא</li><li>המלצה</li><li>תקציר מנהלים</li><li>בדיקת עקביות בדוח</li></ul></div>
+      <div class="ft">כל הנחיה נוסתה על תיק הדוגמה.</div></div>
+    <div class="sheet" data-s="2" style="flex:1.25"><div class="rb">דף כללים לשימוש<small>עמוד אחד</small></div>
+      <div class="bd"><div class="two"><div class="no"><b>אין להזין לכלי שהחברה לא אישרה</b>מידע אישי, מסווג, מסחרי או חסוי.<br>קו מנחה 5.1 במדריך.</div><div class="yes"><b>אינו מוגבל</b>מסמכים פומביים, כמו חוזרים ותקנים, כל עוד החברה לא אסרה את הכלי.<br>קו מנחה 1 במדריך.</div></div>
+        <h5 style="margin-top:12px">שלוש בדיקות לכל תשובה</h5><ul><li>מראה מקום לכל קביעה</li><li>פתיחת הסעיף במקור ואימות הלשון</li><li>חישוב חוזר של כל מספר</li></ul><p style="color:var(--ink2);margin-top:4px">קו מנחה 9 במדריך.</p></div>
+      <div class="ft">לפי הקווים המנחים למשתמש הקצה, נספח ד׳ ב[[guide|מדריך מערך הדיגיטל הלאומי לשימוש אחראי בבינה מלאכותית]], מאי 2026.</div></div>
+    <div class="sheet" data-s="3" style="flex:.95"><div class="rb">תיק הדוגמה<small>לתרגול חוזר</small></div>
+      <div class="bd"><div class="fl"><i style="background:#d93a45">PDF</i>הנוהל הבדוי, 40 עמודים</div><div class="fl"><i style="background:#2b6cd9">DOCX</i>ההנחיות שהוקלדו בהרצאה</div><div class="fl"><i style="background:#2b6cd9">DOCX</i>התשובות שהתקבלו</div>
+        <p style="margin-top:12px;color:var(--ink2)">התיק מאפשר לחזור על כל שלב באופן עצמאי, ולהחליף את הנוהל הבדוי בנוהל של החברה.</p></div></div>
+  </div>
+  <div class="gain" data-s="4" style="margin-top:14px"><i>התועלת למבקר</i>שלוש משימות שחוזרות בכל ביקורת מתקצרות, וכל תוצאה מאומתת מול המקור לפני שמסתמכים עליה.</div>
+</section>

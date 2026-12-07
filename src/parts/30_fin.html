@@ -1,0 +1,169 @@
+<!-- 10 · opener 3.2 -->
+<section class="slide dark o2 op" id="op2" data-title="3.2 · הדוח הכספי בעיני המבקר: סימני אזהרה">
+  <div class="orb bleed" style="width:240px;height:240px;left:-90px;bottom:-110px;background:radial-gradient(circle at 60% 40%,#ffcf7a,#d98a00 70%);opacity:.6"></div>
+  <div class="oph"><div class="bignum" style="color:#f2b33d">3.2</div><div><div class="kick">אפשרות שנייה · הכלי: רשימת בדיקה מודפסת, ו-Claude להשוואת ביאורים</div><h1>הדוח הכספי בעיני המבקר: סימני אזהרה</h1></div></div>
+  <p class="sub"><b>מטרת המפגש:</b> מבקר הפנים אינו מבקר את הדוחות הכספיים, אבל הדוח מראה היכן כדאי לבדוק. המפגש מקנה שש בדיקות חשבון קבועות, שבעזרתן בוחרים נושאים לתוכנית העבודה ומכינים שאלות לדיון בדוחות.</p>
+  <div class="lab">מהלך המפגש, 60 דקות</div>
+  <div class="tl stg" data-s="1" style="--ac:#d98a00">
+    <div class="seg" style="flex:24"><u>10 דקות</u><b>1. פתיחה</b><p><b>על המסך:</b> שתי חברות בדויות עם אותו רווח נקי. באחת מהן התזרים מפעילות שוטפת שלילי שלוש שנים, ויתרת הלקוחות הוכפלה.</p><p><b>המשתתפים:</b> בוחרים חברה ונושא ביקורת, ומנמקים לפי השורות בדוח.</p></div>
+    <div class="seg" style="flex:28"><u>25 דקות</u><b>2. שש בדיקות בדוח</b><p><b>על המסך:</b> דוח כספי פומבי של חברה ממשלתית, שתיבחר בתיאום עם המזמינים. לכל בדיקה: היכן הנתון, איך מחשבים, ואיזו תוצאה מצדיקה שאלה.</p><p><b>המשתתפים:</b> מחשבים כל בדיקה בדף המודפס, תוך כדי הקריאה.</p></div>
+    <div class="seg" style="flex:24"><u>10 דקות</u><b>3. השוואת ביאורים ב-Claude</b><p><b>על המסך:</b> Claude מקבל את הביאורים של שנתיים, ומפיק טבלה של השינויים באומדנים ובמדיניות החשבונאית.</p><p><b>המשתתפים:</b> מאתרים בדוח את הביאור שהשתנה, ובודקים שהטבלה מדויקת.</p></div>
+    <div class="seg" style="flex:24"><u>15 דקות</u><b>4. תרגיל וסיכום</b><p><b>על המסך:</b> נתוני שלוש שנים של חברה בדויה, בעמוד אחד. לאחר מכן ניסוח שתי שאלות להנהלה.</p><p><b>המשתתפים:</b> מחשבים בזוגות את שש הבדיקות, ומאתרים שלוש חריגות.</p></div>
+  </div>
+  <div class="outs" data-s="2"><b>התוצרים למשתתפים:</b><span class="chip">רשימת בדיקה לדוח כספי</span><span class="chip">דוח לדוגמה, פתור</span><span class="chip">עשר שאלות להנהלה</span></div>
+</section>
+
+<!-- 11 · two companies -->
+<section class="slide o2" id="s21" data-title="3.2 · שתי חברות, אותו רווח נקי">
+  <style>
+    #s21 .co{flex:1;background:#fff;border:2px solid var(--line);border-radius:18px;padding:10px 16px 10px;position:relative;transition:border-color .5s,box-shadow .5s}
+    #s21 .co>h3{font-size:23px;font-weight:800;display:flex;align-items:center;gap:10px}
+    #s21 .co>h3 small{font-size:16.5px;font-weight:400;color:var(--mut)}
+    #s21 .gs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
+    #s21 .gt{font-size:17.5px;font-weight:800;text-align:center;line-height:1.2;height:40px;display:grid;place-items:center}
+    #s21 .co.lit{border-color:var(--bad);box-shadow:0 0 0 5px rgba(217,58,69,.14)}
+    #s21 .co .stamp{position:absolute;left:14px;top:8px}
+    #s21 .defs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    #s21 .def{font-size:17.5px;padding:8px 14px}
+  </style>
+  <span class="fict">חברות בדויות · במיליוני ש״ח</span>
+  <div class="kick"><span class="tag">3.2</span><span class="part">חלק 1 במפגש · פתיחה, 10 דקות</span></div>
+  <h2>שתי חברות, אותו רווח נקי. <em>באיזו מהן פותחים ביקורת?</em></h2>
+  <div class="body" style="gap:18px;flex:none;margin-top:10px">
+    <div class="co"><h3>חברה א׳ <small>הכנסות: 100, 105, 110</small></h3>
+      <div class="gs">
+        <div><div class="gt">רווח נקי</div><div class="bc b0" data-v="12,13,14" data-max="16" data-l="2023,2024,2025" data-hgt="150"></div></div>
+        <div data-s="1"><div class="gt">תזרים מפעילות שוטפת</div><div class="bc" data-v="13,14,15" data-max="16" data-min="-6" data-c="#1f9a57" data-l="2023,2024,2025" data-hgt="150"></div></div>
+        <div data-s="2"><div class="gt">לקוחות</div><div class="bc" data-v="20,21,22" data-max="44" data-c="#d98a00" data-l="2023,2024,2025" data-hgt="150"></div></div>
+      </div></div>
+    <div class="co" data-on="3"><span class="stamp bad" data-s="3">נושא לתוכנית העבודה</span><h3>חברה ב׳ <small>הכנסות: 100, 105, 110</small></h3>
+      <div class="gs">
+        <div><div class="gt">רווח נקי</div><div class="bc b0" data-v="12,13,14" data-max="16" data-l="2023,2024,2025" data-hgt="150"></div></div>
+        <div data-s="1"><div class="gt">תזרים מפעילות שוטפת</div><div class="bc" data-v="-2,-4,-5" data-max="16" data-min="-6" data-c="#1f9a57" data-l="2023,2024,2025" data-hgt="150"></div></div>
+        <div data-s="2"><div class="gt">לקוחות</div><div class="bc" data-v="20,30,41" data-max="44" data-c="#d98a00" data-l="2023,2024,2025" data-hgt="150"></div></div>
+      </div></div>
+  </div>
+  <div class="defs" style="margin-top:10px">
+    <div class="def" data-s="1"><b>תזרים מפעילות שוטפת:</b> המזומן שנכנס לחברה בפועל מהפעילות, אחרי התשלומים. בחברה ב׳ הוא שלילי שלוש שנים, אף שהיא מדווחת על רווח.</div>
+    <div class="def" data-s="2"><b>לקוחות:</b> סכומים שלקוחות חייבים לחברה וטרם שולמו. בחברה ב׳ היתרה הוכפלה, וההכנסות עלו ב-10% בלבד.</div>
+  </div>
+  <div class="gain" data-s="3" style="margin-top:10px;font-size:19.5px"><i>המסקנה</i>רווח שאינו מלווה במזומן, לצד יתרת לקוחות שגדלה מהר מההכנסות, מכוון את הביקורת בחברה ב׳ לגבייה, להכרה בהכנסה ולחובות מסופקים.</div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>[[ias7|תקן חשבונאות בינלאומי 7, דוח על תזרימי מזומנים]], מציג בנפרד את המזומן מהפעילות השוטפת. הפער בין הרווח למזומן והגידול בלקוחות ביחס להכנסות הם שניים מהמדדים במחקר [[beneish|Beneish (1999)]] לאיתור הטיית דוחות.</span></div>
+</section>
+
+<!-- 12 · six checks -->
+<section class="slide o2" id="s22" data-title="3.2 · שש בדיקות חשבון על הדוח">
+  <style>
+    #s22 table.t{font-size:17.5px}
+    #s22 table.t td{padding:6px 12px;transition:background .4s}
+    #s22 table.t td:first-child{font-weight:700}
+    #s22 .nt{font-size:16.5px;line-height:1.38;border-radius:8px;padding:4px 10px;margin-top:5px;background:#f6f2ea;transition:background .4s}
+    #s22 .nt.lit{background:#fff1b8}
+    #s22 .chk{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:5px 11px;line-height:1.3}
+    #s22 .chk>b{flex:none;width:30px;height:30px;border-radius:9px;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:17.5px;margin-top:2px}
+    #s22 .chk u{text-decoration:none;font-weight:800;font-size:18px;display:block}
+    #s22 .chk span.x{font-size:16.5px;color:var(--ink2)}
+    #s22 .chk em{font-style:normal;color:#8a5600;font-weight:700}
+    #s22 .chk.lit{border-color:var(--ac);box-shadow:0 0 0 4px rgba(201,131,0,.18)}
+    #s22 .sub{font-size:17.5px;margin-top:4px}
+  </style>
+  <span class="fict">חברה בדויה · במיליוני ש״ח</span>
+  <div class="kick"><span class="tag">3.2</span><span class="part">חלק 2 במפגש · 25 דקות</span></div>
+  <h2>שש בדיקות חשבון, <em>ולכל אחת מקור מקצועי</em></h2>
+  <p class="sub"><b>IAS ו-IFRS:</b> תקני הדיווח הכספי הבינלאומיים. <b>[[isa240|ISA 240]]:</b> תקן הביקורת הבינלאומי על תרמית. <b>[[beneish|Beneish (1999)]]:</b> מחקר שהשווה חברות שהיטו דוחות לחברות אחרות, ומצא מדדים חשבונאיים שמבחינים ביניהן.</p>
+  <div class="body" style="gap:18px;margin-top:10px">
+    <div class="col" style="flex:.9;gap:0">
+      <div class="paper grow" style="padding:12px 16px">
+        <div class="hd"><span>נתיבי הדרום בע״מ · תמצית הדוחות</span><span>במיליוני ש״ח</span></div>
+        <table class="t"><thead><tr><th>הסעיף בדוח</th><th class="num">2025</th><th class="num">2024</th></tr></thead><tbody>
+          <tr data-on="2,5"><td>הכנסות</td><td class="num">110</td><td class="num">105</td></tr>
+          <tr data-on="5"><td>מזה: הכנסות מהמדינה</td><td class="num">68</td><td class="num">61</td></tr>
+          <tr data-on="1,3,6"><td>רווח נקי</td><td class="num">14</td><td class="num">13</td></tr>
+          <tr data-on="1"><td>תזרים מפעילות שוטפת</td><td class="num">(5)</td><td class="num">(4)</td></tr>
+          <tr data-on="2"><td>לקוחות</td><td class="num">41</td><td class="num">30</td></tr>
+          <tr data-on="3"><td>פרויקטים בהקמה, עלויות שנרשמו כנכס</td><td class="num">31</td><td class="num">18</td></tr>
+          <tr data-on="4"><td>הפרשות לתביעות ולזכויות עובדים</td><td class="num">6</td><td class="num">9</td></tr>
+          <tr data-on="6"><td>הוצאות פחת</td><td class="num">4</td><td class="num">6</td></tr>
+        </tbody></table>
+        <div class="nt" data-on="6"><b>ביאור 3:</b> אורך החיים של הציוד עודכן מ-10 שנים ל-15 שנים.</div>
+        <div class="nt" data-on="4"><b>ביאור 21:</b> תביעות פתוחות נגד החברה: 19. אשתקד: 14.</div>
+      </div>
+    </div>
+    <div class="col" style="flex:1.1;gap:6px">
+      <div class="chk" data-s="1" data-on="1"><b>1</b><div><u>רווח מול תזרים מזומנים <span class="std">[[ias7|IAS 7]]</span><span class="std b">[[beneish|Beneish: צבירות]]</span></u><span class="x">רווח של 14 ותזרים שוטף של מינוס 5: הרווח לא התקבל במזומן. <em>מה מקור הפער?</em></span></div></div>
+      <div class="chk" data-s="2" data-on="2"><b>2</b><div><u>לקוחות מול הכנסות <span class="std">[[ifrs15|IFRS 15]]</span><span class="std b">[[beneish|Beneish: ימי לקוחות]]</span></u><span class="x">לקוחות ÷ הכנסות × 365: 136 ימים, לעומת 104 אשתקד. <em>מי החייבים, ומה גיל החוב?</em></span></div></div>
+      <div class="chk" data-s="3" data-on="3"><b>3</b><div><u>עלויות שנרשמו כנכס <span class="std">[[ias16|IAS 16]]</span><span class="std">[[ias23|IAS 23]]</span><span class="std b">[[beneish|Beneish: איכות הנכסים]]</span></u><span class="x">תוספת של 13 לנכס בשנה, מול רווח של 14. <em>אילו עלויות נרשמו כנכס, ולפי איזה כלל?</em></span></div></div>
+      <div class="chk" data-s="4" data-on="4"><b>4</b><div><u>הפרשות לתביעות ולזכויות עובדים <span class="std">[[ias37|IAS 37]]</span><span class="std">[[ias19|IAS 19]]</span><span class="std">[[isa240|ISA 240]]</span></u><span class="x">ההפרשה ירדה מ-9 ל-6, והתביעות עלו מ-14 ל-19. <em>מי אמד, ועל סמך מה?</em></span></div></div>
+      <div class="chk" data-s="5" data-on="5"><b>5</b><div><u>עסקאות עם המדינה <span class="std">[[ias24|IAS 24]]</span><span class="std">[[isa240|ISA 240]]</span></u><span class="x">68 ÷ 110: 62% מההכנסות מגיעות מהמדינה. <em>האם התנאים מעוגנים בהסכם כתוב?</em></span></div></div>
+      <div class="chk" data-s="6" data-on="6"><b>6</b><div><u>שינויים באומדנים <span class="std">[[ias8|IAS 8]]</span><span class="std b">[[beneish|Beneish: פחת]]</span></u><span class="x">הפחת ירד מ-6 ל-4 אחרי הארכת אורך החיים: 2 מתוך הרווח נובעים מהשינוי. <em>מי אישר אותו?</em></span></div></div>
+    </div>
+  </div>
+  <div class="basis"><b>הערה</b><span>הדוח שבשקף בדוי. במפגש עצמו נקרא דוח כספי פומבי של חברה ממשלתית, שתיבחר בתיאום עם המזמינים. לחיצה על שם תקן פותחת את המקור.</span></div>
+</section>
+
+<!-- 13 · notes comparison -->
+<section class="slide o2" id="s23" data-title="3.2 · השוואת הביאורים של שנתיים ב-Claude">
+  <style>
+    #s23 .yr{font-size:16.5px;padding:11px 14px}
+    #s23 .yr p{margin-top:3px;line-height:1.4}
+    #s23 td .stamp{font-size:14.5px;padding:0 8px}
+    #s23 .msg{font-size:18.5px}
+  </style>
+  <span class="fict">חברה בדויה</span>
+  <div class="kick"><span class="tag">3.2</span><span class="part">חלק 3 במפגש · 10 דקות</span></div>
+  <h2>Claude משווה את הביאורים של שנתיים, <em>והמבקר מאמת</em></h2>
+  <p class="sub"><b>ביאורים:</b> ההסברים המילוליים שמצורפים לדוח הכספי. שינוי במדיניות חשבונאית או באומדן מדווח בהם, ולא רק במספרים.</p>
+  <div class="body" style="margin-top:10px">
+    <div class="col" style="width:300px;flex:none;gap:10px">
+      <div class="paper yr"><div class="hd"><span>ביאורים לדוחות</span><b>2024</b></div><p><b>2.</b> הכנסה מוכרת עם מסירת העבודה.</p><p><b>3.</b> ציוד מופחת על פני 10 שנים.</p><p><b>21.</b> 14 תביעות. הפרשה: 9.</p></div>
+      <div class="paper yr"><div class="hd"><span>ביאורים לדוחות</span><b>2025</b></div><p><b>2.</b> הכנסה מוכרת לפי שיעור ההשלמה.</p><p><b>3.</b> ציוד מופחת על פני 15 שנים.</p><p><b>21.</b> 19 תביעות. הפרשה: 6.</p><p><b>27.</b> ערבות מדינה להלוואה.</p></div>
+    </div>
+    <div class="win claude grow">
+      <div class="bar"><svg class="spark"><use href="#spark"/></svg>Claude<small>מוצג מהחשבון של המרצה</small></div>
+      <div class="in">
+        <div class="msg user" data-s="1"><div class="att"><i>PDF</i>ביאורים 2024</div> <div class="att"><i>PDF</i>ביאורים 2025</div><div data-type="הצג בטבלה כל שינוי באומדנים ובמדיניות החשבונאית בין שתי השנים: מספר הביאור, הנוסח ב-2024 והנוסח ב-2025."></div></div>
+        <div class="msg ai" data-s="2"><svg class="spark" style="margin-top:3px"><use href="#spark"/></svg><div class="tx">
+          <table class="t sm"><thead><tr><th>ביאור</th><th>2024</th><th>2025</th><th>סוג השינוי</th><th></th></tr></thead><tbody class="stg">
+            <tr><td class="num">2</td><td>הכנסה מוכרת עם מסירת העבודה</td><td>הכנסה מוכרת לפי שיעור ההשלמה</td><td>מדיניות</td><td><span class="stamp ok" data-s="3">אומת בדוח</span></td></tr>
+            <tr><td class="num">3</td><td>אורך חיי הציוד: 10 שנים</td><td>15 שנים</td><td>אומדן</td><td><span class="stamp ok" data-s="3">אומת בדוח</span></td></tr>
+            <tr><td class="num">21</td><td>14 תביעות, הפרשה 9</td><td>19 תביעות, הפרשה 6</td><td>אומדן</td><td></td></tr>
+            <tr><td class="num">27</td><td>אין</td><td>ערבות מדינה להלוואה של 40</td><td>ביאור חדש</td><td></td></tr>
+          </tbody></table></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="gain" data-s="3" style="margin-top:10px;font-size:19.5px"><i>המשתתפים</i>מאתרים בדוח המודפס את הביאור שהשתנה, ובודקים שהטבלה מדויקת. רק שינוי שאומת נכנס לשאלות להנהלה.</div>
+  <div class="basis"><b>הבסיס המקצועי</b><span>[[ias8|תקן חשבונאות בינלאומי 8]] מחייב לתת גילוי בביאורים לשינוי במדיניות חשבונאית ולשינוי באומדן. לכן השוואת הביאורים בין שנתיים מאתרת את השינויים שהחברה עצמה דיווחה עליהם.</span></div>
+</section>
+
+<!-- 14 · outputs 3.2 -->
+<section class="slide o2" id="s24" data-title="3.2 · התוצרים למשתתפים">
+  <style>
+    #s24 table.t{font-size:17.5px}#s24 table.t th{background:#8a5a00}
+    #s24 table.t td{padding:10px 8px;line-height:1.3}#s24 table.t td:first-child,#s24 table.t td:last-child{white-space:nowrap}
+    #s24 .q{background:var(--acbg);border-radius:10px;padding:10px 13px;margin-bottom:9px;font-size:20px;line-height:1.38}#s24 .bd{font-size:19.5px}
+    #s24 mark{background:#ffd08a;border-radius:4px;padding:0 3px}
+  </style>
+  <div class="kick"><span class="tag">3.2</span><span class="part">נשלחים למשתתפים באותו יום, כקבצים לעריכה</span></div>
+  <h2>התוצרים למשתתפים: <em>הדוח הכספי בעיני המבקר</em></h2>
+  <div class="body" style="gap:18px;margin-top:14px">
+    <div class="sheet" data-s="1" style="flex:1.75"><div class="rb">רשימת בדיקה לדוח כספי<small>עמוד אחד</small></div>
+      <div class="bd" style="padding:10px 12px">
+        <table class="t"><thead><tr><th>הבדיקה</th><th>הנוסחה</th><th>התוצאה שמצדיקה שאלה</th><th>המקור</th></tr></thead><tbody>
+          <tr><td>רווח מול תזרים</td><td>תזרים שוטף ÷ רווח נקי</td><td>נמוך מ-1 כמה שנים ברצף</td><td>[[ias7|IAS 7]]</td></tr>
+          <tr><td>לקוחות מול הכנסות</td><td>לקוחות ÷ הכנסות × 365</td><td>ימי הלקוחות עולים</td><td>[[ifrs15|IFRS 15]]</td></tr>
+          <tr><td>עלויות שנרשמו כנכס</td><td>התוספת השנתית ÷ הרווח</td><td>תוספת גדולה ביחס לרווח</td><td>[[ias16|IAS 16]]</td></tr>
+          <tr><td>הפרשות</td><td>ההפרשה מול מספר התביעות</td><td>הפרשה יורדת, תביעות עולות</td><td>[[ias37|IAS 37]]</td></tr>
+          <tr><td>עסקאות עם המדינה</td><td>הכנסות מהמדינה ÷ ההכנסות</td><td>חוב של המדינה שהולך וגדל</td><td>[[ias24|IAS 24]]</td></tr>
+          <tr><td>שינויים באומדנים</td><td>השפעת השינוי על הרווח</td><td>שינוי שמגדיל את הרווח</td><td>[[ias8|IAS 8]]</td></tr>
+        </tbody></table></div>
+      <div class="ft">לכל בדיקה רשומה גם השורה בדוח שממנה לוקחים כל מספר. מקורות הרשימה: [[beneish|Beneish (1999)]], וגורמי הסיכון ב-[[isa240|ISA 240]].</div></div>
+    <div class="col" style="flex:1;gap:14px">
+      <div class="sheet" data-s="2"><div class="rb">דוח לדוגמה, פתור<small>הדוח שנקרא בהרצאה</small></div>
+        <div class="bd">שש הבדיקות מחושבות ומסומנות על הדוח עצמו, למשל: <mark>לקוחות 41</mark> <mark>תזרים (5)</mark>. הדוח הפתור משמש דוגמה לקריאת הדוח של החברה.</div></div>
+      <div class="sheet grow" data-s="3"><div class="rb">עשר שאלות להנהלה<small>שאלה לכל תוצאה חריגה</small></div>
+        <div class="bd"><div class="q">מדוע הרווח עלה והתזרים מפעילות שוטפת ירד?</div><div class="q">מה הבסיס לשינוי באומדן ההפרשה לתביעות?</div><div style="color:var(--mut);font-size:17px">ועוד שמונה שאלות. לשימוש בדיון על הדוחות ובוועדת הביקורת.</div></div></div>
+    </div>
+  </div>
+  <div class="gain" data-s="4" style="margin-top:14px"><i>התועלת למבקר</i>נושאי הביקורת נבחרים על סמך הדוח הכספי, והמבקר מגיע לדיון בדוחות עם שאלות מנוסחות.</div>
+</section>
