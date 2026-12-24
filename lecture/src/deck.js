@@ -26,20 +26,11 @@ function countUp(el){
   cancelAnimationFrame(el._r);if(calm||reading){el.textContent=f(to);return;}
   var a=performance.now();(function t(n){var p=Math.min(1,Math.max(0,(n-a)/900));el.textContent=f(to*(1-Math.pow(1-p,3)));if(p<1)el._r=requestAnimationFrame(t);})(a);
 }
-/* slide specific drawing */
-var DOT=[[0,0,0],[0,0,0],[11,0,0],[64,0,0],[85,80,0],[85,80,38]];
-var HOOK={
-  dots:function(k,s){var v=DOT[k],d=$('.dfield i',s);d.forEach(function(e,i){e.className=i<v[2]?'r':i<v[0]?'u':i>=220-v[1]?'n':'';});
-    s.querySelector('.kn').style.visibility=k>=4?'':'hidden';s.querySelector('.kr').style.visibility=k>=5?'':'hidden';
-    s.querySelector('.ku').style.visibility=k>=2?'':'hidden';},
-  eighteen:function(k,s){var g=+s.querySelector('input').value;$('.g100 i',s).forEach(function(e,i){e.className=k>=1&&i<18?'f':i<g?'g':'';});}
-};
 function paint(i,k,quiet){
   var s=slides[i],fresh=[];s.dataset.step=k;
   $('[data-s]',s).forEach(function(e){var on=+e.dataset.s<=k;if(on&&!e.classList.contains('on')){fresh.push(e);if(!quiet)$('[data-count]',e).forEach(countUp);}e.classList.toggle('on',on);});
   $('[data-h]',s).forEach(function(e){e.classList.toggle('lit',+e.dataset.h<=k);});
   $('[data-on]',s).forEach(function(e){var on=e.dataset.on.split(',').indexOf(String(k))>=0;if(on&&!e.classList.contains('lit'))fresh.push(e);e.classList.toggle('lit',on);});
-  if(HOOK[s.id])HOOK[s.id](k,s);
   return fresh;
 }
 function say(t){live.textContent='';setTimeout(function(){live.textContent=t;},60);}
@@ -77,7 +68,7 @@ function dlg(id){var d=document.getElementById(id);if(d.open)d.close();else d.sh
 function notes(){
   if(!NOTES||!pw||pw.closed)return;
   var n=NOTES[slides[cur].id]||{},d=pw.document,el=t0===null?0:Math.floor((Date.now()-t0)/1000);
-  var nx=st[cur]<steps[cur]?'עוד '+(steps[cur]-st[cur])+' שלבים בשקופית הזו':(slides[cur+1]?'השקופית הבאה: '+slides[cur+1].dataset.title:'סוף ההרצאה');
+  var nx=st[cur]<steps[cur]?(steps[cur]-st[cur]===1?'עוד שלב אחד':'עוד '+(steps[cur]-st[cur])+' שלבים')+' בשקופית הזו':(slides[cur+1]?'השקופית הבאה: '+slides[cur+1].dataset.title:'סוף ההרצאה');
   var key=cur+'.'+st[cur];
   if(d.body.dataset.k!==key){d.body.dataset.k=key;d.getElementById('n').innerHTML='<p class="a">דקות '+n.from+' עד '+n.to+' · שקופית '+(cur+1)+' מתוך '+slides.length+'</p><h1>'+slides[cur].dataset.title+'</h1>'+n.html+'<p class="nx">'+nx+'</p>';d.scrollingElement.scrollTop=0;}
   var m=el/60,s=d.getElementById('c');s.textContent=(t0===null?'השעון יתחיל בלחיצה הראשונה':Math.floor(m)+':'+('0'+el%60).slice(-2)+(m>n.to+1?' · איחור של '+Math.round(m-n.to)+' דק׳':m<n.from-1?' · לפני הזמן':' · בזמן'));
@@ -116,8 +107,6 @@ $('[data-do]').forEach(function(b){b.addEventListener('click',function(){({next:
 $('dialog .x').forEach(function(b){b.addEventListener('click',function(){b.closest('dialog').close();});});
 if(!NOTES)$('.priv').forEach(function(e){e.remove();});
 var ol=document.querySelector('#toc ol');slides.forEach(function(s,i){var li=document.createElement('li'),b=document.createElement('button');b.innerHTML='<b>'+(i+1)+'</b><span></span>';b.lastChild.textContent=s.dataset.title;b.addEventListener('click',function(){document.getElementById('toc').close();go(i,0);});li.appendChild(b);ol.appendChild(li);});
-var gi=document.querySelector('#eighteen input');gi.addEventListener('input',function(){document.querySelector('#eighteen output').textContent=gi.value+'%';HOOK.eighteen(st[cur],slides[cur]);});
-gi.addEventListener('pointerup',function(){setTimeout(function(){gi.blur();},0);});
 var idle;function wake(){root.classList.remove('idle');document.querySelector('.ui').classList.remove('idle');clearTimeout(idle);idle=setTimeout(function(){root.classList.add('idle');document.querySelector('.ui').classList.add('idle');},2500);}
 addEventListener('mousemove',wake);addEventListener('keydown',function(){});wake();
 addEventListener('beforeprint',function(){slides.forEach(function(s,i){paint(i,steps[i],true);});});
