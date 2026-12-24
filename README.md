@@ -12,15 +12,18 @@
 
 ### על מה היא בנויה
 
-כל מספר, ציטוט ומסך בהרצאה מגיע ממסמך שפורסם לציבור, או מהרצה מתועדת של Claude על המסמכים האלה ב-23.12.2026. אין בה חברה, נוהל או ממצא מומצאים.
+המספרים, הציטוטים ומסכי הכלי מגיעים ממסמכים שפורסמו לציבור, או מהרצות של Claude על המסמכים האלה ב-23 וב-24.12.2026.
 
 | המקור | למה שימש |
 |---|---|
-| [חוזר רשות החברות, סעיף 2.6, נוסח 2019](https://www.gov.il/BlobFolder/policy/gca-hozrim-folder-hr/he/files_Regulations_gca-hozrim-folder-hr.pdf) | מטריצת החובות, לוח המועדים, 12 השאלות |
+| [חוזר רשות החברות, סעיף 2.6, נוסח 2019](https://www.gov.il/BlobFolder/policy/gca-hozrim-folder-hr/he/files_Regulations_gca-hozrim-folder-hr.pdf) | מטריצת החובות, לוח המועדים, השאלות על החוזר |
+| [חוזר רשות החברות, 17.8.2026, מדד ממשל תאגידי](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/hozer-17082026/he/hozrim-gca_hozer-17082026.pdf) | לוח המועדים, תיק האסמכתאות |
+| [ק״ת 11036, 28.12.2023](https://olaw.org.il/takanot/takanot-11036.pdf) ו[ק״ת 12186, 1.1.2026](https://olaw.org.il/takanot/takanot-12186.pdf) | התקרות של משרד מסוף 2023 |
 | [תקנות חובת המכרזים, חוברת החשב הכללי, 2022](https://www.gov.il/BlobFolder/generalpage/trainings-array/he/files_trainings_Requierd-Tenders-Law.pdf) ו[נוסח ישן](https://www.btl.gov.il/Laws1/02_0071_100000.pdf) | תוכנית הביקורת, השוואת הנוסחים |
 | [מבקר המדינה, מאי 2023, התקשרויות תקשוב בפטור ממכרז](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2023/2023.5-Cyber/2023.5-Cyber-101-Tikshuv.pdf) | בדיקות הנתונים והתרשים |
-| [קובץ התקשרויות, רבעון 3 של 2025, אתר חופש המידע](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/forein3_2025/he/repository-of-answers_ministry-of-foreign-affairs_forein3_2025.xlsx) | בדיקות הנתונים, טיוטת הממצא |
-| [הנחיה 1.1.31](https://www.gov.il/BlobFolder/policy/secure_use_of_chat_based_on_ai/he/meshilut_Secure%20use%20of%20chat%20based%20on%20AI.pdf) ו[המדריך הממשלתי, נספח ד׳](https://www.gov.il/BlobFolder/news/ai-guide/he/DL-57390%20AI%20Responsible%20Use%20Manual-hebrew.pdf) | תוכנית הביקורת על שימוש בבינה |
+| [קובץ התקשרויות, הדיווח לרבעון 3 של 2025, אתר חופש המידע](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/forein3_2025/he/repository-of-answers_ministry-of-foreign-affairs_forein3_2025.xlsx) | בדיקות הנתונים, תרגיל הניסוח |
+| [הנחיה 1.1.31](https://www.gov.il/BlobFolder/policy/secure_use_of_chat_based_on_ai/he/meshilut_Secure%20use%20of%20chat%20based%20on%20AI.pdf) ו[המדריך הממשלתי, מאי 2026](https://www.gov.il/BlobFolder/news/ai-guide/he/DL-57390%20AI%20Responsible%20Use%20Manual-hebrew.pdf) | הביקורת על שימוש העובדים ועל מערכת. המלצות |
+| [תקנות הגנת הפרטיות (אבטחת מידע), 2017](https://www.gov.il/BlobFolder/generalpage/1files/he/IT2017.pdf) ו[מדריך תיקון 13](https://www.gov.il/BlobFolder/reports/guide_tikon13_professional/he/tikun%2013%20_170825.pdf) | מה מחייב, ומתי מדווחים על אירוע |
 | [שאלון מבקר המדינה, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/2026-Parallel-Audit-on-AI-Questionnaire.pdf) ו[סקר בנק ישראל והמכון הישראלי לדמוקרטיה](https://www.idi.org.il/books/64529) | נתוני השימוש |
 
 הרשימה המלאה, כולל עמודי הפרטיות של הספקים, נמצאת בערכה.
@@ -28,9 +31,11 @@
 ### איך נעשו ההרצות, ומה הן לא מוכיחות
 
 - כל בקשה הורצה פעם אחת, ב-Claude. בכלי אחר או בגרסה אחרת התוצאה עשויה להיות אחרת.
-- המסכים הם שחזור מעוצב. ההוראה והפלט אמיתיים, ומקוצרים.
-- הציטוטים הושוו למקור, והמספרים חושבו מחדש בקוד נפרד. במקום אחד נמצא הפרש, והוא מוצג בהרצאה.
-- הבדיקה על קובץ ההתקשרויות הסתיימה בתצפית שדורשת בירור, ולא בממצא. אין כאן קביעה על המשרד או על ספק.
+- מסכי הכלי הם שחזור מעוצב. הטקסט שבהם לקוח מההרצות, ומקוצר.
+- הציטוטים הושוו למקור בעזרת קוד, והמספרים חושבו שוב בקוד נפרד. גם הקוד הזה נכתב בעזרת Claude, ולכן זו אינה בדיקה בלתי תלויה.
+- בדיקת הנתונים הראשונה הניחה תקרה של 50,000 ש״ח לכל השנים. מ-28.12.2023 התקרה של משרד היא 100,000 ש״ח. הבדיקה תוקנה, והתיקון מוצג בהרצאה.
+- לא נבדק אם הוראת השעה על התקרות חלה גם על חברה ממשלתית, ולא נבדק אם תקנות אבטחת המידע תוקנו אחרי 2017.
+- הבדיקה על קובץ ההתקשרויות היא תרגיל. היא לא נבדקה עם המשרד, ואין בה קביעה עליו או על ספק.
 
 ### הפעלה
 

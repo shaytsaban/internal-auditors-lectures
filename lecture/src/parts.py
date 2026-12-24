@@ -48,15 +48,14 @@ def table_say(caption, head, rows, first=True):
             f'<thead><tr>{_cells(strip(head), "th")}</tr></thead><tbody>{body}</tbody></table></div>')
 
 
-def app(name, files, ask, answer="", art_head="", art="", cw="560px", one=False, time="", box=False):
+def app(name, files, ask, answer="", art_head="", art="", cw="560px", one=False, box=False):
     """A reconstruction of the Claude window. The texts inside come from the recorded runs."""
     chips = "".join(f'<span class="file"><bdi>{f}</bdi></span>' for f in files)
     chips = f'<div class="files">{chips}</div>' if files else ""
     ans = f'<div class="ab">{answer}</div>' if answer else ""
     side = f'<div class="art">{f"<p class=ah>{art_head}</p>" if art_head else ""}{art}</div>' if art else ""
     comp = '<div class="cmp" aria-hidden="true"><span>+</span><i></i></div>' if box else ""
-    t = f'<span class="tm">{time}</span>' if time else ""
-    return (f'<div class="app{" one" if one else ""}" style="--cw:{cw}"><div class="bar"><b><bdi>Claude</bdi></b><span>{name}</span>{t}</div>'
+    return (f'<div class="app{" one" if one else ""}" style="--cw:{cw}"><div class="bar"><b><bdi>Claude</bdi></b><span>{name}</span></div>'
             f'<div class="chat"><div class="ub">{chips}<p>{ask}</p></div>{ans}{comp}</div>{side}</div>')
 
 
@@ -69,6 +68,11 @@ def take(text, small="", s=None):
     return f'<p class="take"{f" data-s={s}" if s else ""}>{text}{f"<small>{small}</small>" if small else ""}</p>'
 
 
+def end(text, small="", s=None):
+    """The closing line of a slide, without a banner. The yellow banner (take) is kept for the main points."""
+    return f'<p class="end"{f" data-s={s}" if s else ""}>{text}{f"<small>{small}</small>" if small else ""}</p>'
+
+
 def src(text):
     return f'<p class="src">{text}</p>'
 
@@ -78,7 +82,7 @@ def img(name, alt):
     return f'<img src="data:image/png;base64,{b}" alt="{alt}">'
 
 
-def columns(vals, labels, w=800, h=500, hot=(), ymax=None, step=None, show=(), limit=None):
+def columns(vals, labels, w=800, h=500, hot=(), ymax=None, step=None, show=(), limits=(), fat=.62):
     """Column chart: one series, one hue, the columns the slide is about in yellow with an ink edge."""
     top, bottom, left, right = 60, 60, 78, 30
     ph, pw = h - top - bottom, w - left - right
@@ -89,7 +93,7 @@ def columns(vals, labels, w=800, h=500, hot=(), ymax=None, step=None, show=(), l
         out.append(f'<line x1="{left}" x2="{w - right}" y1="{y(g):.1f}" y2="{y(g):.1f}" stroke="{"#12141A" if g == 0 else "#C9CEDA"}" stroke-width="{3 if g == 0 else 1.5}"/>'
                    f'<text x="{left - 14}" y="{y(g) + 9:.1f}" font-size="27" text-anchor="end" fill="#4A5160" style="fill:#4A5160">{g}</text>')
     band = pw / len(vals)
-    bw = band * .62
+    bw = band * fat
     for i, v in enumerate(vals):
         x = left + band * i + (band - bw) / 2
         hh = ph * v / ymax
@@ -103,9 +107,10 @@ def columns(vals, labels, w=800, h=500, hot=(), ymax=None, step=None, show=(), l
     for i, l in labels:
         out.append(f'<text x="{left + band * i:.1f}" y="{y(0) + 42:.1f}" font-size="27" text-anchor="middle">{l}</text>'
                    f'<line x1="{left + band * i:.1f}" x2="{left + band * i:.1f}" y1="{y(0):.1f}" y2="{y(0) + 12:.1f}" stroke="#12141A" stroke-width="2"/>')
-    if limit is not None:
-        x = left + band * limit
-        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="22" y2="{y(0):.1f}" stroke="#4A5160" stroke-width="2" stroke-dasharray="7 5"/>'
-                   f'<text x="{x - 60:.1f}" y="26" font-size="27" text-anchor="end">הסף: 50,000</text>')
+    for at, text, side in limits:
+        x = left + band * at
+        dx = -14 if side == "end" else 14
+        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="6" y2="{y(0):.1f}" stroke="#12141A" stroke-width="3" stroke-dasharray="9 7"/>'
+                   f'<text x="{x + dx:.1f}" y="30" font-size="29" font-weight="700" text-anchor="{side}">{text}</text>')
     # numbers run left to right on the axis, also on a right to left page
     return f'<svg viewBox="0 0 {w} {h}" direction="ltr" aria-hidden="true">{"".join(out)}</svg>'

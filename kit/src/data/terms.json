@@ -1,74 +1,92 @@
 [
-[
-"מסלול ותאריך העמוד",
-"על אילו מנויים חל",
-"משמש לשיפור המודל כברירת מחדל?",
-"איך מבטלים",
-"האם אנשים עשויים לקרוא",
-"כמה זמן נשמר",
-"במה מנהל המערכת שולט"
-],
-[
-"Claude פרטי\n16.3.2026",
-"Free, Pro ו-Max, וגם Claude Code כשנכנסים אליו מחשבון כזה.\n\"our consumer products such as Claude Free, Pro, Max and when accounts from those plans use Claude Code\"",
-"תלוי בבחירת המשתמש. מה מסומן מראש: לא מופיע בעמוד.\n\"You choose to allow us to use your chats and coding sessions to improve Claude\"\nגם שיחה שסומנה לבדיקת בטיחות עשויה לשמש לאימון.\n\"Your conversations are flagged for safety review\"\n\"including training models for use by our Safeguards team\"",
-"העמוד מזכיר הגדרה בשם Model Improvement, בלי הוראות כיבוי. שיחות Incognito לא משמשות לשיפור.\n\"Your Incognito chats are not used to improve Claude, even if you have enabled Model Improvement in your Privacy Settings\"",
-"לא מופיע בעמוד. כתוב ששיחות מסומנות עשויות לעבור בדיקת בטיחות, בלי לציין אם אדם קורא אותן.",
-"שיחה רגילה: לא מופיע בעמוד.\nשיחה שנשלח עליה משוב: עד 5 שנים.\n\"we will store the entire related conversation, including any content, custom styles or conversation preferences, in our secured back-end for up to 5 years\"",
-"לא מופיע בעמוד."
-],
-[
-"Claude עסקי\n18.8.2026",
-"Claude for Work, ה-API ו-Claude Gov. בהמשך העמוד מוזכרים גם Team ו-Enterprise.\n\"our commercial products such as Claude for Work and the Anthropic API\"",
-"לא.\n\"By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models.\"",
-"אין צורך לבטל, אבל משוב או הסכמה אחרת פותחים את השיחה לאימון.\n\"If you explicitly report feedback or bugs to us (e.g. via our thumbs up/down feedback button), or otherwise choose to allow us to use your data, then we may use your chats and coding sessions to train our models.\"",
-"לא מופיע בעמוד.",
-"שיחה רגילה: לא מופיע בעמוד.\nשיחה שנשלח עליה משוב: עד 5 שנים.\n\"in our secured back-end for up to 5 years\"",
-"ב-Team וב-Enterprise אפשר לחסום שליחת משוב. שליטה אחרת: לא מופיע בעמוד.\n\"you can disable the ability for members of your organization to submit feedback to Anthropic via the thumbs up / down button using the Rate chats setting\""
-],
-[
-"ChatGPT פרטי\n13.3.2026",
-"שירותים ליחידים: ChatGPT, Sora ו-Operator. שמות המנויים: לא מופיע בעמוד.\n\"our services for individuals such as ChatGPT, Sora, or Operator\"",
-"כן, אלא אם המשתמש ביטל.\n\"ChatGPT, for instance, improves by further training on the conversations people have with it, unless you opt out\"",
-"בפורטל הפרטיות או בהגדרות. הביטול חל רק על שיחות חדשות.\n\"Once you opt out, new conversations will not be used to train our models.\"\nגם Temporary Chat לא משמש לאימון. ל-Sora יש הגדרה נפרדת.\n\"Sora has separate controls\"",
-"לא מופיע בעמוד.",
-"כתוב שנשמר מידע מסוים. לכמה זמן: לא מופיע בעמוד.\n\"We retain certain data from your interactions with us\"",
-"לא מופיע בעמוד."
-],
-[
-"ChatGPT Enterprise, Edu ו-Healthcare\n8.1.2026",
-"שלושת המוצרים האלה.\n\"ChatGPT Enterprise, ChatGPT Edu, and ChatGPT for Healthcare\"",
-"לא.\n\"By default, we do not use your business data for training our models.\"",
-"אין צורך לבטל, אלא אם הארגון הסכים לשתף. הסכמה יכולה להינתן גם דרך מנגנון משוב. איך חוזרים ממנה: לא מופיע בעמוד.\n\"If you have explicitly opted in to share your data with us\"\n\"for example, through our opt-in feedback mechanisms\"",
-"כן, עובדי OpenAI מורשים, במקרים מוגבלים.\n\"for the purposes of resolving incidents, recovering end user conversations with your explicit permission, or where required by applicable law\"",
-"מנהל המערכת קובע. שיחה שנמחקה מוסרת בתוך 30 יום, אלא אם החוק מחייב לשמור.\n\"Your workspace admins control how long your data is retained.\"\n\"Any deleted conversations are removed from our systems within 30 days, unless we are legally required to retain them.\"",
-"משך השמירה, גישה לתיעוד השיחות ואילו יישומים מחוברים.\n\"workspace admins can access an audit log of conversations and GPTs through the Enterprise Compliance API\"\n\"Your workspace admins can control which apps are enabled for your workspace.\""
-],
-[
-"ChatGPT Business\n8.1.2026",
-"ChatGPT Business, לעסקים קטנים וצומחים.\n\"Built for small and growing businesses\"",
-"לא.\n\"By default, we do not use your business data for training our models.\"",
-"כמו בשורה הקודמת.\n\"If you have explicitly opted in to share your data with us\"",
-"כן, עובדי OpenAI מורשים וגם קבלנים חיצוניים. הקבלנים בודקים רק שימוש לרעה.\n\"authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance\"\n\"specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse\"",
-"מנהל המערכת יכול לקבוע. שיחה שנמחקה או לא נשמרה מוסרת בתוך 30 יום, עם חריגים.\n\"Your workspace admins can control how long your data is retained\"\n\"Any deleted or unsaved conversations are removed from our systems within 30 days, unless longer retention is required by law, or is reasonably necessary to protect our services or any third party from harm.\"",
-"צפייה בשיחות העובדים, ייצוא ומחיקה, וגם אילו יישומים מחוברים.\n\"Workspace admins have control over workspaces and can view, access, export, and delete end user conversations in the workspace.\""
-],
-[
-"OpenAI API\n8.1.2026",
-"פיתוח של החברה שמתחבר ישירות למודל.\n\"The OpenAI API Platform gives developers access to powerful models\"",
-"לא.\n\"By default, we do not use your business data for training our models.\"",
-"כמו בשתי השורות הקודמות.\n\"If you have explicitly opted in to share your data with us\"",
-"כן, עובדים מורשים וקבלנים, כמו ב-Business.\n\"Our access to API business data stored on our systems is limited to\"",
-"עד 30 יום, למעט שירותים מסוימים וחובה חוקית.\n\"OpenAI may securely retain API inputs and outputs for up to 30 days to provide the services and to identify abuse\"\nקבצים שהועלו להתאמת מודל נשמרים עד שהלקוח מוחק אותם.\n\"Data submitted to fine-tune a model is retained until the customer deletes the files.\"",
-"הארגון קובע למי יש גישה, ויכול לבקש שהתוכן לא יישמר כלל, בכפוף לתנאים.\n\"You decide who has access within your organization\"\n\"You can also request zero data retention (ZDR) for eligible endpoints if you have a qualifying use-case.\""
-],
-[
-"Gemini Apps\n14.12.2026",
-"שימוש ב-Gemini מחשבון Google מחובר. על חשבון עבודה או לימודים עשויים לחול תנאים אחרים.\n\"If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms.\"",
-"כשההגדרה פעילה, כן. אם היא פעילה מראש: לא מופיע בעמוד.\n\"Google uses the content of your chats to train generative AI models\"\nהקלטות קול ווידאו של Gemini Live לא משמשות לאימון כברירת מחדל.\n\"By default, your Gemini Live audio, video and screenshares are not used to train generative AI models.\"",
-"מכבים את ההגדרה ב-Gemini History, או משתמשים בשיחה זמנית. משוב מחזיר את השיחה לאימון.\n\"Your future chats won’t be used to train generative AI models, unless you provide feedback\"\nגם אחרי הכיבוי יש שימוש לשיפור השירותים.\n\"Future chats will be reviewed and used to improve Google services in other ways\"",
-"כן, גם אם העובד כיבה את ההגדרות.\n\"Regardless of your settings, Google uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\"\n\"Please don’t enter confidential information that you wouldn’t want a reviewer to see\"",
-"18 חודשים כברירת מחדל. המשתמש יכול לשנות ל-3 חודשים, ל-36 או ללא הגבלה.\n\"from the default of 18 months to 3 months, 36 months, or indefinite\"\nשיחה שאדם בדק נשמרת עד 3 שנים, גם אם נמחקה.\n\"Reviewed chats are saved for up to 3 years, even if you delete them.\"\nכשההיסטוריה כבויה: כחודשיים.\n\"future chats will still be saved for around 2 months\"",
-"לא מופיע בעמוד."
-]
+ [
+  "מסלול ותאריך העמוד",
+  "על אילו מנויים חל",
+  "משמש לשיפור המודל כברירת מחדל?",
+  "איך מבטלים",
+  "האם אנשים עשויים לקרוא",
+  "כמה זמן נשמר",
+  "במה מנהל המערכת שולט"
+ ],
+ [
+  "Claude פרטי\n16.3.2026",
+  "Free, Pro ו-Max, וגם Claude Code כשנכנסים אליו מחשבון כזה.\n\"our consumer products such as Claude Free, Pro, Max and when accounts from those plans use Claude Code\"",
+  "תלוי בבחירת המשתמש. מה מסומן מראש: לא מופיע בעמוד.\n\"You choose to allow us to use your chats and coding sessions to improve Claude\"\nגם שיחה שסומנה לבדיקת בטיחות עשויה לשמש לאימון.\n\"Your conversations are flagged for safety review\"\n\"including training models for use by our Safeguards team\"",
+  "העמוד מזכיר הגדרה בשם Model Improvement, בלי הוראות כיבוי. שיחות Incognito לא משמשות לשיפור.\n\"Your Incognito chats are not used to improve Claude, even if you have enabled Model Improvement in your Privacy Settings\"",
+  "לא מופיע בעמוד. כתוב ששיחות מסומנות עשויות לעבור בדיקת בטיחות, בלי לציין אם אדם קורא אותן.",
+  "שיחה רגילה: לא מופיע בעמוד.\nשיחה שנשלח עליה משוב: עד 5 שנים.\n\"we will store the entire related conversation, including any content, custom styles or conversation preferences, in our secured back-end for up to 5 years\"",
+  "לא מופיע בעמוד."
+ ],
+ [
+  "Claude עסקי\n18.8.2026",
+  "Claude for Work, ה-API ו-Claude Gov. בהמשך העמוד מוזכרים גם Team ו-Enterprise.\n\"our commercial products such as Claude for Work and the Anthropic API\"",
+  "לא.\n\"By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models.\"",
+  "אין צורך לבטל, אבל משוב או הסכמה אחרת פותחים את השיחה לאימון.\n\"If you explicitly report feedback or bugs to us (e.g. via our thumbs up/down feedback button), or otherwise choose to allow us to use your data, then we may use your chats and coding sessions to train our models.\"",
+  "לא מופיע בעמוד.",
+  "שיחה רגילה: לא מופיע בעמוד.\nשיחה שנשלח עליה משוב: עד 5 שנים.\n\"in our secured back-end for up to 5 years\"",
+  "ב-Team וב-Enterprise אפשר לחסום שליחת משוב. שליטה אחרת: לא מופיע בעמוד.\n\"you can disable the ability for members of your organization to submit feedback to Anthropic via the thumbs up / down button using the Rate chats setting\""
+ ],
+ [
+  "ChatGPT פרטי\n13.3.2026",
+  "שירותים ליחידים: ChatGPT, Sora ו-Operator. שמות המנויים: לא מופיע בעמוד.\n\"our services for individuals such as ChatGPT, Sora, or Operator\"",
+  "כן, אלא אם המשתמש ביטל.\n\"ChatGPT, for instance, improves by further training on the conversations people have with it, unless you opt out\"",
+  "בפורטל הפרטיות או בהגדרות. הביטול חל רק על שיחות חדשות.\n\"Once you opt out, new conversations will not be used to train our models.\"\nגם Temporary Chat לא משמש לאימון. ל-Sora יש הגדרה נפרדת.\n\"Sora has separate controls\"",
+  "לא מופיע בעמוד.",
+  "כתוב שנשמר מידע מסוים. לכמה זמן: לא מופיע בעמוד.\n\"We retain certain data from your interactions with us\"",
+  "לא מופיע בעמוד."
+ ],
+ [
+  "ChatGPT Enterprise, Edu ו-Healthcare\n8.1.2026",
+  "שלושת המוצרים האלה.\n\"ChatGPT Enterprise, ChatGPT Edu, and ChatGPT for Healthcare\"",
+  "לא.\n\"By default, we do not use your business data for training our models.\"",
+  "אין צורך לבטל, אלא אם הארגון הסכים לשתף. הסכמה יכולה להינתן גם דרך מנגנון משוב. איך חוזרים ממנה: לא מופיע בעמוד.\n\"If you have explicitly opted in to share your data with us\"\n\"for example, through our opt-in feedback mechanisms\"",
+  "כן, עובדי OpenAI מורשים, במקרים מוגבלים.\n\"for the purposes of resolving incidents, recovering end user conversations with your explicit permission, or where required by applicable law\"",
+  "מנהל המערכת קובע. שיחה שנמחקה מוסרת בתוך 30 יום, אלא אם החוק מחייב לשמור.\n\"Your workspace admins control how long your data is retained.\"\n\"Any deleted conversations are removed from our systems within 30 days, unless we are legally required to retain them.\"",
+  "משך השמירה, גישה לתיעוד השיחות ואילו יישומים מחוברים.\n\"workspace admins can access an audit log of conversations and GPTs through the Enterprise Compliance API\"\n\"Your workspace admins can control which apps are enabled for your workspace.\""
+ ],
+ [
+  "ChatGPT Business\n8.1.2026",
+  "ChatGPT Business, לעסקים קטנים וצומחים.\n\"Built for small and growing businesses\"",
+  "לא.\n\"By default, we do not use your business data for training our models.\"",
+  "כמו בשורה הקודמת.\n\"If you have explicitly opted in to share your data with us\"",
+  "כן, עובדי OpenAI מורשים וגם קבלנים חיצוניים. הקבלנים בודקים רק שימוש לרעה.\n\"authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance\"\n\"specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse\"",
+  "מנהל המערכת יכול לקבוע. שיחה שנמחקה או לא נשמרה מוסרת בתוך 30 יום, עם חריגים.\n\"Your workspace admins can control how long your data is retained\"\n\"Any deleted or unsaved conversations are removed from our systems within 30 days, unless longer retention is required by law, or is reasonably necessary to protect our services or any third party from harm.\"",
+  "צפייה בשיחות העובדים, ייצוא ומחיקה, וגם אילו יישומים מחוברים.\n\"Workspace admins have control over workspaces and can view, access, export, and delete end user conversations in the workspace.\""
+ ],
+ [
+  "OpenAI API\n8.1.2026",
+  "פיתוח של החברה שמתחבר ישירות למודל.\n\"The OpenAI API Platform gives developers access to powerful models\"",
+  "לא.\n\"By default, we do not use your business data for training our models.\"",
+  "כמו בשתי השורות הקודמות.\n\"If you have explicitly opted in to share your data with us\"",
+  "כן, עובדים מורשים וקבלנים, כמו ב-Business.\n\"Our access to API business data stored on our systems is limited to\"",
+  "עד 30 יום, למעט שירותים מסוימים וחובה חוקית.\n\"OpenAI may securely retain API inputs and outputs for up to 30 days to provide the services and to identify abuse\"\nקבצים שהועלו להתאמת מודל נשמרים עד שהלקוח מוחק אותם.\n\"Data submitted to fine-tune a model is retained until the customer deletes the files.\"",
+  "הארגון קובע למי יש גישה, ויכול לבקש שהתוכן לא יישמר כלל, בכפוף לתנאים.\n\"You decide who has access within your organization\"\n\"You can also request zero data retention (ZDR) for eligible endpoints if you have a qualifying use-case.\""
+ ],
+ [
+  "Gemini Apps\n14.12.2026",
+  "שימוש ב-Gemini מחשבון Google מחובר. על חשבון עבודה או לימודים עשויים לחול תנאים אחרים.\n\"If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms.\"",
+  "כשההגדרה פעילה, כן. אם היא פעילה מראש: לא מופיע בעמוד.\n\"Google uses the content of your chats to train generative AI models\"\nהקלטות קול ווידאו של Gemini Live לא משמשות לאימון כברירת מחדל.\n\"By default, your Gemini Live audio, video and screenshares are not used to train generative AI models.\"",
+  "מכבים את ההגדרה ב-Gemini History, או משתמשים בשיחה זמנית. משוב מחזיר את השיחה לאימון.\n\"Your future chats won’t be used to train generative AI models, unless you provide feedback\"\nגם אחרי הכיבוי יש שימוש לשיפור השירותים.\n\"Future chats will be reviewed and used to improve Google services in other ways\"",
+  "כן, גם אם העובד כיבה את ההגדרות.\n\"Regardless of your settings, Google uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\"\n\"Please don’t enter confidential information that you wouldn’t want a reviewer to see\"",
+  "18 חודשים כברירת מחדל. המשתמש יכול לשנות ל-3 חודשים, ל-36 או ללא הגבלה.\n\"from the default of 18 months to 3 months, 36 months, or indefinite\"\nשיחה שאדם בדק נשמרת עד 3 שנים, גם אם נמחקה.\n\"Reviewed chats are saved for up to 3 years, even if you delete them.\"\nכשההיסטוריה כבויה: כחודשיים.\n\"future chats will still be saved for around 2 months\"",
+  "לא מופיע בעמוד."
+ ],
+ [
+  "Microsoft 365 Copilot\n9.12.2026",
+  "העמוד עוסק ב-Copilot שבתוך Microsoft 365 של הארגון. Copilot הפרטי: לא נבדק.\n\"Prompts, responses, and data accessed through Microsoft Graph\"",
+  "לא.\n\"Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs, including those used by Microsoft Copilot.\"",
+  "אין צורך לבטל. משוב עשוי לשמש לשיפור המוצר, ולא לאימון המודל.\n\"We don't use this feedback to train the foundation LLMs used by Microsoft Copilot.\"",
+  "לפי העמוד, Microsoft ויתרה על ניטור לרעה שכולל קריאה של אדם.\n\"Microsoft Copilot services have opted out of it\"",
+  "השיחות נשמרות, ומנהל המערכת קובע מדיניות שמירה.\n\"Admins can also use Microsoft Purview to set retention policies for the data related to chat interactions with Copilot.\"",
+  "חיפוש בשיחות, תקופת שמירה, משוב, ואילו מודלים של ספקים אחרים פועלים.\n\"As an admin, you can decide whether to use these models to power your experiences\""
+ ],
+ [
+  "Gemini ב-Google Workspace\n10.12.2026",
+  "חשבון Google של ארגון.\n\"Your content is not used for any other customers.\"",
+  "לא, בלי רשות של הארגון.\n\"Workspace does not use customer data for training models without customer's prior permission or instruction.\"",
+  "אין צורך לבטל.",
+  "לא, בלי רשות של הארגון.\n\"Your content is not human reviewed or otherwise used for Generative AI model training outside your domain without permission.\"",
+  "מנהל המערכת קובע. כשההיסטוריה כבויה: עד 72 שעות.\n\"When Gemini conversation history is off, new chats are saved in user accounts for up to 72 hours\"",
+  "אם לשמור שיחות ולכמה זמן.\n\"The Gemini app enables admins to manage whether Gemini conversations are saved and for how long before they're automatically deleted.\""
+ ]
 ]
