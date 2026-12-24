@@ -38,7 +38,7 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .tb tbody tr{border-bottom:2px solid var(--line)}
 .tb td:last-child,.tb th:last-child{padding-left:0}
 .tb tr.hit,.tb td.hit{transition:background .35s}
-.tb tr.hit.lit,.tb td.hit.lit{background:var(--yel)}
+.tb tr.hit.lit{background:var(--yel)}.tb td.hit.lit{background:linear-gradient(var(--yel),var(--yel)) no-repeat right/calc(100% - 14px) 100%}.tb td.hit.lit:last-child{background-size:100% 100%}
 .tb td.hit.lit,.tb tr.hit.lit>:first-child{box-shadow:12px 0 0 var(--yel)}.tb tr.hit.lit>:last-child{box-shadow:-12px 0 0 var(--yel)}
 .tb .no{color:var(--red);font-weight:700}.tb .ok{color:var(--blue);font-weight:700}
 .tb .n{white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -51,7 +51,7 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .app{flex:1;min-height:0;margin-top:26px;margin-bottom:22px;display:grid;grid-template-columns:var(--cw,560px) 1fr;grid-template-rows:54px 1fr;border:2px solid #D5CFBE;border-radius:16px;overflow:hidden;background:#F6F4ED;box-shadow:0 18px 44px rgba(18,20,26,.13)}
 .app .bar{grid-column:1/-1;display:flex;align-items:center;gap:22px;padding:0 24px;background:#ECE8DB;border-bottom:2px solid #D5CFBE;font-size:27px;color:#3B3A34}
 .app .bar b{font-size:28px;color:var(--ink)}
-.app .chat{padding:20px 24px 18px;display:flex;flex-direction:column;gap:15px;min-height:0;font-size:28px;line-height:1.34}
+.app .chat{padding:20px 24px 18px;display:flex;flex-direction:column;gap:15px;min-height:0;font-size:32px;line-height:1.3}
 .app .files{display:flex;flex-wrap:wrap;gap:10px}
 .app .file{background:#fff;border:2px solid #D5CFBE;border-radius:10px;padding:6px 14px;font-size:27px;line-height:1.2}
 .app .ub .files{margin-bottom:12px}
@@ -116,12 +116,13 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 /* second half opener */
 .turn{flex:1;display:grid;grid-template-columns:1fr 760px;gap:90px;align-items:center;padding-bottom:60px}
 .hero b{display:block;font-size:400px;line-height:.86;letter-spacing:-.03em;color:var(--yel)}
+.hero small{display:block;font-size:34px;margin-top:20px}
 .hero span{display:block;font-size:50px;line-height:1.26;font-weight:600;margin-top:38px;max-width:860px}
 .blue .fact{border-color:rgba(255,255,255,.45);grid-template-columns:220px 1fr;padding:30px 0}.blue .fact b{color:#fff;font-size:100px}.blue .fact span{font-size:38px}
 
 /* small additions per layout */
 .app .am{font-size:29px;margin-bottom:10px}
-.num.sm{gap:7px}.num.sm li{font-size:29px;line-height:1.28;padding-right:42px}
+.num.sm{gap:7px}.num.sm li{font-size:31px;line-height:1.26;padding-right:42px}
 .num.wh{background:#fff;border:2px solid #D5CFBE;border-radius:12px;padding:20px 24px;gap:11px}
 .num.wh li{font-size:34px;line-height:1.26;padding-right:48px}
 .pj{display:grid;grid-template-columns:1fr 600px;gap:52px;flex:1;min-height:0}
