@@ -145,9 +145,21 @@ def show(text, k, o, tag="span", cls="", style=""):
     return f'<{tag} class="{cls}" data-s="{k}" data-o="{o}"{f' style="{style}"' if style else ""}>{text}</{tag}>'
 
 
+WIG = ('<path class="wg" d="M206 6C96 -14 34 40 40 118C44 172 20 196 26 236C52 262 92 252 104 222C84 170 92 104 122 72C170 78 226 66 262 46C304 60 326 110 322 168C318 214 330 246 356 258C392 262 408 226 392 192C376 156 392 118 380 78C360 20 280 -10 206 6Z"/>'
+       '<path class="l" style="stroke-width:9" d="M74 130Q60 -6 210 -8Q360 -6 346 130"/><rect class="hp" x="54" y="112" width="36" height="62" rx="16"/><rect class="hp" x="330" y="112" width="36" height="62" rx="16"/><path class="l" style="stroke-width:8" d="M72 174Q84 214 150 206"/>')
+
+
+def bust(face="smile", wig=False, h=200, cls=""):
+    """Only the head and the shoulders, for a corner of a slide."""
+    s = worker(face, "", h).replace('viewBox="0 0 420 620"', 'viewBox="0 -16 420 400"').replace('class="wk"', f'class="wk {cls}"')
+    s = re.sub(r'<rect class="bd".*?</text>', "", s)
+    return s.replace("</svg>", WIG + "</svg>") if wig else s
+
+
 def worker(face="dots", badge="?", h=620):
     """The worker nobody hired: the head is a chat bubble, the badge is blank until the end."""
     faces = {"dots": '<circle class="dot" cx="165" cy="108" r="13"/><circle class="dot" cx="210" cy="108" r="13"/><circle class="dot" cx="255" cy="108" r="13"/>',
+             "smug": '<circle class="dot" cx="176" cy="98" r="12"/><circle class="dot" cx="244" cy="98" r="12"/><path class="l" style="stroke-width:9" d="M222 70Q246 54 268 68"/><path class="l" d="M178 134Q222 148 256 122"/>',
              "smile": '<circle class="dot" cx="176" cy="92" r="12"/><circle class="dot" cx="244" cy="92" r="12"/><path class="l" d="M168 124Q210 160 252 124"/>'}
     return (f'<svg class="wk" viewBox="0 0 420 620" height="{h}" aria-hidden="true">'
             '<path class="l" d="M112 26H308Q352 26 352 70V146Q352 190 308 190H214L168 232V190H112Q68 190 68 146V70Q68 26 112 26Z"/>'
