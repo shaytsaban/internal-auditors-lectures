@@ -181,12 +181,14 @@ addEventListener('mousemove',wake);addEventListener('keydown',function(){});wake
 addEventListener('beforeprint',function(){slides.forEach(function(s,i){paint(i,steps[i],true);});});
 addEventListener('afterprint',function(){if(!reading)paint(cur,st[cur],true);});
 
-function hash(){var m=/^#(\d+)(?:\.(\d+|e))?$/.exec(location.hash);if(!m)return false;var i=+m[1]-1;if(cur===i&&String(st[i])===(m[2]||'0'))return true;go(i,m[2]==='e'?steps[Math.min(i,steps.length-1)]:+(m[2]||0));return true;}
+function hash(h){var m=/^#(\d+)(?:\.(\d+|e))?$/.exec(h||location.hash);if(!m)return false;var i=+m[1]-1;if(cur===i&&String(st[i])===(m[2]||'0'))return true;go(i,m[2]==='e'?steps[Math.min(i,steps.length-1)]:+(m[2]||0));return true;}
 addEventListener('hashchange',function(){if(!reading)hash();});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){slides.forEach(function(s,i){if(reading||i===cur){marks(i,-1,true);marks(i,reading?steps[i]:st[i],true);}});});
 window.DECK={busy:HAND.busy,finish:HAND.finish,go:go,next:next,prev:prev,steps:steps,slides:slides,mode:mode};
 var phone=matchMedia('(max-width:800px)').matches&&!Q.has('play');
-mode(Q.has('read')||(phone&&!location.hash));
-if(!reading)hash();
+/* go(0) inside mode() rewrites the address, so the requested slide is read first */
+var asked=location.hash;
+mode(Q.has('read')||(phone&&!asked));
+if(!reading&&asked)hash(asked);
 fit();
 })();
