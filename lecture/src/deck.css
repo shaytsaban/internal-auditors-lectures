@@ -433,6 +433,16 @@ bdi,.ltr{direction:ltr;unicode-bidi:isolate}
 .acc li{display:grid;grid-template-columns:auto auto 1fr;gap:30px;align-items:center;height:100px;border-bottom:2px solid var(--line)}.acc li:last-child{border:0}
 .acc li p{font-size:42px;line-height:1.1}.acc>div:first-child li p{width:170px}.acc>div:last-child li p{width:590px;white-space:nowrap}
 .acc .vn{font-size:33px;line-height:1.16}.exc{font-size:40px;font-weight:600;margin-top:18px}
+/* the thread of the investigation */
+.trl{position:absolute;left:96px;top:64px;display:flex;align-items:center;gap:12px;font-size:29px;line-height:1}
+.trl bdi{border:3px solid var(--ink);border-radius:10px;padding:11px 16px;background:#fff;font-weight:600;margin-left:6px}
+.trl i{font-style:normal;width:46px;height:46px;border-radius:50%;border:3px solid var(--line);color:var(--mut);display:grid;place-items:center;font-size:27px;font-weight:700}
+.trl .dn{background:var(--ink);border-color:var(--ink);color:#fff}.trl .now{background:var(--yel);border-color:var(--ink);color:var(--ink)}
+.two3{display:grid;grid-template-columns:640px 1fr;gap:48px;margin-top:34px}
+.two3 .mini .bar{font-size:32px;color:var(--ink)}.two3 .bar span{font-size:28px;color:var(--mut)}
+.tb.lgt{font-size:40px;background:#fff;margin:0}.tb.lgt th,.tb.lgt td{text-align:center;padding:9px 8px;font-variant-numeric:tabular-nums}.tb.lgt thead th{font-size:30px}.tb.lgt tr:last-child td{border-bottom:0}
+.und{margin-top:34px}.und .bigp{font-size:42px;margin-top:14px}.und h3{font-size:42px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:10px}.tri li{border-top:6px solid var(--blue);padding-top:10px;font-size:35px;line-height:1.25}.tri b{display:block;font-size:42px;line-height:1.2}
 /* three actions */
 .fnd{left:96px;line-height:1.2}
 .act{flex:1;display:grid;grid-template-rows:repeat(3,1fr);margin:30px 0 10px}
