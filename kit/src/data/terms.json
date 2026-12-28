@@ -73,12 +73,21 @@
  ],
  [
   "Microsoft 365 Copilot\n9.12.2026",
-  "העמוד עוסק ב-Copilot שבתוך Microsoft 365 של הארגון. Copilot הפרטי: לא נבדק.\n\"Prompts, responses, and data accessed through Microsoft Graph\"",
+  "העמוד עוסק ב-Copilot שבתוך Microsoft 365 של הארגון. Copilot הפרטי: בשורה הבאה.\n\"Prompts, responses, and data accessed through Microsoft Graph\"",
   "לא.\n\"Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs, including those used by Microsoft Copilot.\"",
   "אין צורך לבטל. משוב עשוי לשמש לשיפור המוצר, ולא לאימון המודל.\n\"We don't use this feedback to train the foundation LLMs used by Microsoft Copilot.\"",
   "לפי העמוד, Microsoft ויתרה על ניטור לרעה שכולל קריאה של אדם.\n\"Microsoft Copilot services have opted out of it\"",
   "השיחות נשמרות, ומנהל המערכת קובע מדיניות שמירה.\n\"Admins can also use Microsoft Purview to set retention policies for the data related to chat interactions with Copilot.\"",
   "חיפוש בשיחות, תקופת שמירה, משוב, ואילו מודלים של ספקים אחרים פועלים.\n\"As an admin, you can decide whether to use these models to power your experiences\""
+ ],
+ [
+  "Copilot פרטי\nנפתח ב-28.12.2026",
+  "שימוש ב-Copilot מחשבון Microsoft אישי, או בלי חשבון.",
+  "לא, למשתמשים בישראל, עד הודעה חדשה.\n\"no user data will be used for generative AI model training in those locations until further notice\"\nבמדינות אחרות: כן, עד שמבטלים.",
+  "בישראל אין צורך. במדינות אחרות מבטלים בהגדרות.\n\"You can opt out of use of your conversation activity for model training at any time.\"",
+  "כן, חלק מהשיחות, ואי אפשר לבטל.\n\"an opt-out of human review is not available\"",
+  "18 חודשים כברירת מחדל. המשתמש יכול למחוק קודם.\n\"By default, we store conversation activity for 18 months.\"",
+  "חשבון אישי. אין בו מנהל מערכת של החברה."
  ],
  [
   "Gemini ב-Google Workspace\n10.12.2026",
