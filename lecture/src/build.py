@@ -55,7 +55,7 @@ def page(notes=None):
 <div id="live" class="vh" aria-live="polite"></div>
 <dialog id="toc" aria-labelledby="toch"><h2 id="toch">תוכן ההרצאה</h2><ol></ol><button class="x">סגירה</button></dialog>
 <dialog id="help" aria-labelledby="helph"><h2 id="helph">מקשים</h2><dl>
-<dt>חץ שמאלה, רווח</dt><dd>השלב הבא. לחיצה בזמן הכתיבה משלימה אותה</dd><dt>חץ ימינה</dt><dd>השלב הקודם</dd><dt>F</dt><dd>מסך מלא</dd><dt>T</dt><dd>תוכן ההרצאה</dd><dt>R</dt><dd>תצוגת קריאה, עם הסבר בכתב לכל שקופית</dd><dt>P</dt><dd>קצב הכתיבה: רגיל, איטי, מהיר</dd><dt>W</dt><dd>השלב האחרון נכתב שוב</dd><dt>B</dt><dd>מסך שחור</dd><dt class="priv">N</dt><dd class="priv">הערות מרצה ושעון, בחלון נפרד</dd></dl><button class="x">סגירה</button></dialog>
+<dt>חץ שמאלה, רווח</dt><dd>השלב הבא. לחיצה בזמן הכתיבה משלימה אותה</dd><dt>חץ ימינה</dt><dd>השלב הקודם</dd><dt>F</dt><dd>מסך מלא</dd><dt>T</dt><dd>תוכן ההרצאה</dd><dt>R</dt><dd>תצוגת קריאה, עם הסבר בכתב לכל שקופית</dd><dt>P</dt><dd>קצב הכתיבה: רגיל, איטי, מהיר</dd><dt>W</dt><dd>השלב האחרון נכתב שוב</dd><dt>B</dt><dd>מסך שחור</dd><dt>1, 2, 3</dt><dd>התשובה שקיבלה רוב, בשקופית ההצבעה</dd><dt class="priv">N</dt><dd class="priv">הערות מרצה ושעון, בחלון נפרד</dd></dl><button class="x">סגירה</button></dialog>
 {n}
 <script>
 {js}
